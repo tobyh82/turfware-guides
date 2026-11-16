@@ -4,7 +4,7 @@ title: "Planner"
 
 # Planner
 
-The Planner (headed Operations Planner in the app) is your forward-looking capacity view. Across the next four weeks it shows how full each day is — trucks, pallet spaces and drops — alongside how many orders are pending vs confirmed, so you can plan and manage orders against your real capacity.
+The Planner (headed Operations Planner in the app) is your forward-looking capacity view. Over four weeks, starting on Monday of the current week, it shows how full each day is — trucks, pallet spaces and drops — alongside how many orders are pending vs confirmed, so you can plan and manage orders against your real capacity.
 
 ## Where to find it
 
@@ -20,13 +20,17 @@ Each day tile shows, at a glance:
 - **Pallet Spaces** — used / capacity (e.g. `45 / 82`), with a fill bar.
 - **Drops** — used / capacity (e.g. `11 / 76`), with a fill bar.
 
-Use Previous 4 Weeks / Next 4 Weeks to move the window; today is highlighted with a blue border. The Legend button (top right) explains the bar colours.
+- Hover over a Pallet Spaces or Drops bar to see the breakdown: pending, confirmed and available capacity.
+- A tile turns orange when the day reaches 75% of its pallet or drop capacity, and red at 100%. Past days are dimmed.
+- Click a day to open that day's list: the Confirmed orders list for Delivery, or the Preparation or Installation list when that toggle is on.
+
+Use Previous 4 Weeks / Next 4 Weeks to move the window, and **Return to current week** to come back; today is highlighted with a blue border. The Legend button (top right) explains the bar colours.
 
 ![Planner — four-week capacity view](../../assets/dashboard-planner.png)
 
 ## Filter by operation type
 
-Toggle Delivery / Installation / Preparation (top left) to see capacity and orders for each operation stream on its own.
+Toggle Delivery / Installation / Preparation (top left) to see capacity and orders for each operation stream on its own. Installation and Preparation tiles show only the number of jobs, pending and confirmed; trucks, pallets and drops apply to Delivery.
 
 ## Filter by farm group
 

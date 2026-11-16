@@ -10,9 +10,9 @@ Open a customer by clicking their row on the Customers page. The Summary tab is 
 
 ## Customer details
 
-The summary shows the customer's address (mapped), billing address, site contact, email, phone, Segment, Market Channel, Organisation Type, Account Status, Sale Terms, Sales Rep and Credit Limit.
+The summary shows the customer's address (mapped), billing address, site contact name and number, email, phone, LinkedIn, Facebook and Instagram links, Segment, Market Channel, Organisation Type, Account Status, Sale Terms, Sales Rep and Credit Limit.
 
-To change any of them, click ✏ Edit Customer Info (top right), update the fields, and save.
+To change most of them, click ✏ Edit Customer Info (top right), update the fields, and save. **Account Status, Sale Terms and Credit Limit** are the exceptions: they're read from the customer's Sawfish client and can't be edited in Turfware. Change them in Sawfish.
 
 ## Business contacts — who at the customer gets what
 
@@ -26,15 +26,18 @@ Under **Business Contact**, click **Add Contact**. Enter their First and Last na
 - **Quotes** — Customer accepted quote, Customer Quote.
 - **Accounts** — Invoices.
 
-Tick only what that person should get, and click **Save**. To change a contact's preferences later, click the pencil on their row.
+Tick only what that person should get, and click **Save**. To change a contact's preferences later, click the pencil on their row. To remove a contact, open their row and choose **Delete** from the Save dropdown.
+
+The first row of the Business Contact table is the customer's primary contact. Opening it shows *This is customer primary contact*, with no preferences to tick — the primary contact receives everything.
 
 ![Add Business Contact — details and communication preferences](../../assets/customer-add-contact.png)
 
 ### How a contact receives a message
 
-- **Email** — when Turfware sends one of the ticked notifications to the customer, the contact is **copied in (CC)** on the same email. The primary contact still receives it, and the CC line shows who else did.
+- **Email, sent automatically** — for Order delivery ETA, Order Delivered Email (request feedback), Delivery Confirmation, On Hold Orders and Customer accepted quote, the contact is **copied in (CC)** on the same email. The primary contact still receives it, and the CC line shows who else did. (Customer accepted quote is a notice to your own staff, so a contact ticked for it is copied in on that.)
+- **Email, sent by staff** — Order Confirmation (delivery / pick up) and Customer Quote are sent from a send window. Ticked contacts are filled into that window's **To** list alongside the primary contact; remove anyone you don't want before you send.
 - **SMS** — where a notification goes by SMS as well (Order delivery ETA, for example), the contact gets their own text, provided they have a phone number.
-- **Invoices** — ticking Invoices does more than copy an email: the contact is sent to **Sawfish as an invoice recipient** on the customer's client record, so Sawfish's invoice emails and payment reminders go to them as well as to the primary contact. This needs a first name, last name and email on the contact.
+- **Invoices** — ticking Invoices does more than copy an email: the contact is sent to **Sawfish as an invoice recipient** on the customer's client record, so Sawfish's invoice emails — the invoice itself, payment reminders, receipts — and customer statements go to them as well as to the primary contact. This needs a first name, last name and email on the contact.
 
 Whether a notification goes by email, SMS or both is set per template under [Notifications](../notifications/index.md); a contact's ticks decide *who* is included, not *how* it's sent.
 
@@ -61,7 +64,7 @@ The Sawfish Client field links straight through (the ↗ icon) to the customer i
 
 ## Archiving a customer
 
-Administrators can Archive a customer you no longer deal with — the Archive button, top right of the record. It's hidden from the Customers list but kept, not deleted.
+Office staff (Administrator, Super User and User roles) can Archive a customer you no longer deal with — the Archive button, top right of the record. It's hidden from the Customers list but kept, not deleted.
 
 ![Archive a customer from the record](../../assets/customer-archive.png)
 

@@ -6,15 +6,21 @@ title: "How to use the scheduler"
 
 The Scheduling board is where the day's confirmed deliveries are assigned to carriers. Switch between **Daily** and **7 Days** at the top.
 
+Logistics → Scheduling is shown to Admin, Super User and Carrier logins only, not the standard User role.
+
 ## Daily
 
-Pick the delivery date. Tick a carrier at the top to show it as a column; the **Unassigned** column lists every order for that date not yet given to a carrier. Drag an order from Unassigned into a carrier's column to assign it, and click **Confirm Orders** to confirm that carrier's run and email them.
+Pick the delivery date. Tick a carrier at the top to show it as a column; the **Unassigned** column lists every order for that date not yet given to a carrier. Drag an order from Unassigned into a carrier's column to assign it.
+
+- The Unassigned column shows the **Unassigned pallets** total, and a **Filter by farm group** dropdown that narrows Unassigned to orders from one group of farms.
+- Click **Confirm Orders** when the day is allocated. After a warning prompt, it confirms every carrier's unconfirmed orders for that date in one go, and emails each of those carriers their order confirmation.
+- A confirmed order shows a lock icon. If you move a confirmed order to a different carrier, Turfware asks for a note, which is emailed to the carriers about the change.
 
 ![The Daily scheduler — carrier columns with drag-and-drop assignment](../../../assets/scheduler-daily.png)
 
 ## 7 Days
 
-A week at a glance — scheduled items grouped by carrier and date.
+A read-only *Orders / Pallets* table for the seven days from the selected date. There is one row per carrier, plus one for Unassigned, and each cell shows *orders / pallets* for that carrier on that day.
 
 ## Legs on the board
 
@@ -26,9 +32,4 @@ Leg tiles carry a lock and the line *Set on order #27728 — change it there*: t
 
 ## Transport report
 
-**Transport report** (next to Add Truck) produces the day's run sheet for the chosen carrier and date as **CSV**, **Excel** or **PDF**. One row per turf line per leg: Order no., Delivery date, Pickup from, Customer, Address, Suburb, State, Post code, Site contact, Site phone, Customer email, Delivery instructions, Turf, Qty m², Pallets, Pallet type, Pallet code, Est. kg, Via depot and Depot address.
-
-- Only **confirmed** runs are reported, as before.
-- For a multi-leg order, the linehaul carrier's report for the leg date shows the depot as the destination; the delivering carrier's report for the delivery date shows the depot as the pickup. *Via depot* and *Depot address* are blank on a single-leg order.
-- *Est. kg* comes from each turf variety's weight per m² ([Farm Settings → Turf](../../turfware-setup/farm-settings/turf-varieties.md#4-cutting)); *Via depot* and *Depot address* from the carrier's [depot](../../turfware-setup/farm-settings/carrier-settings.md#depot).
-- *Pickup from* is the farm's address on the CSV and Excel, and the farm's name on the PDF. The CSV keeps its existing columns in the same order, so it still imports into carrier systems.
+The transport report (the day's run sheet for one carrier, as Excel or PDF) and the freight booking CSV for your carrier are on the Routing tab, under [Dockets and reports](how-to-use-the-routing-feature.md#dockets-and-reports). Only runs confirmed here with **Confirm Orders** are included.

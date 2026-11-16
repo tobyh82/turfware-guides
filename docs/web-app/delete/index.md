@@ -4,9 +4,9 @@ title: "Delete"
 
 # Delete
 
-The Delete function is a safety net. Deleting a quote, order or schedule removes it from your active lists but doesn't destroy it — the item is moved to the Deleted area and can be restored at any time.
+The Delete function is a safety net. Deleting a quote, order, schedule or user removes it from your active lists but doesn't destroy it — the item is moved to the Deleted area and can be restored at any time.
 
-You can delete and restore three types of item: **quotes**, **orders** and **schedules**.
+You can delete and restore four types of item: **quotes**, **orders**, **schedules** and **users**. Only Administrator and Super User logins can see the Deleted area.
 
 !!! info "What happens to the invoice when you delete an order"
     If the order has already been invoiced, Turfware deals with the Sawfish invoice as part of the delete — an order can no longer be deleted while leaving a live invoice behind.
@@ -16,10 +16,11 @@ You can delete and restore three types of item: **quotes**, **orders** and **sch
 
 ## Deleting an item
 
-You can delete a quote, order or schedule when it's no longer needed. Deleting is safe — the item is soft-deleted, meaning it's removed from your active lists but kept, so it can always be restored.
+You can delete a quote, order, schedule or user when it's no longer needed. Deleting is safe — the item is soft-deleted, meaning it's removed from your active lists but kept, so it can always be restored.
 
 - **Order or quote** — open it and choose Delete from its actions (⋯) menu, then confirm.
-- **Schedule** — delete it from the schedule.
+- **Schedule** (a truck run) — on the [Routing](../logistics/scheduling/how-to-use-the-routing-feature.md) screen, open the arrow next to the truck's **Save** button and click **Delete**.
+- **User** — under Users → User Management, open the user's **More** menu and choose Delete.
 
 The item is removed from your active lists and moved to the Deleted area, where it stays until you restore it.
 
@@ -28,11 +29,11 @@ The item is removed from your active lists and moved to the Deleted area, where 
 
 ## Finding deleted items
 
-In the left-hand navigation menu, click Deleted. Your deleted items are grouped into three tabs: Deleted Quotes, Deleted Orders and Deleted Schedules.
+In the left-hand navigation menu, click Deleted. It opens four links: Deleted Quotes, Deleted Orders, Deleted Schedules and Deleted Users.
 
 ## Restoring a deleted item
 
-- Find the item in the relevant tab (Quotes, Orders or Schedules).
+- Find the item in the relevant list (Quotes, Orders, Schedules or Users).
 - Click the Restore icon in the actions column next to it. The item is restored and reappears in its original location.
 
 ![The Deleted list with the Restore action](../../assets/deleted-restore.png)

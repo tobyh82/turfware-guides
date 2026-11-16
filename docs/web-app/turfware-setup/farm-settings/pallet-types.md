@@ -4,16 +4,16 @@ title: "Pallet Types"
 
 # Pallet Types
 
-Pallet Types are the pallet options available when harvesting an order (e.g. *Steel*, *Wood*). They feed the harvesting pallet type on a turf line and the pallet counts on the [Planner](../../dashboard/planner.md) and [Cut Sheet](../../dashboard/cut-sheet.md).
+Pallet Types are the pallet options for an order (e.g. *Steel*, *Wood*). You choose one per order, in the Pallet type field on the order form. Its abbreviation shows as a coloured tag in the order summary on the [Cut Sheet](../../dashboard/cut-sheet.md) dashboard, and its Name prints on the cut sheet PDF and the transport report.
 
 ## Where to find it
 
-Left-hand navigation → Farm Settings → Pallet Types. Click Create to add one, or click a row to edit.
+Left-hand navigation → Farm Settings → Pallet Types. Click Create Pallet Type to add one, or click a row to edit.
 
 ## Setting up a pallet type
 
-- Name (e.g. *Wood*) and Abbreviation (e.g. *W*) — the abbreviation is used in the apps and on cut sheets.
-- **Pallet Weight in kgs** — the pallet's own weight, used in load and weight calculations.
+- Name (e.g. *Wood*) and Abbreviation (e.g. *W*) — both required. The abbreviation can be up to 5 characters and shows on the Cut Sheet dashboard tag.
+- **Pallet Weight in kgs** — the pallet's own weight. It's recorded for reference only and isn't yet added to the estimated weights on cut sheets or the transport report.
 - **Status** — set Published to use it.
 - **Background Color / Text Color** — the colours the pallet type displays in, so it's easy to spot at a glance.
 

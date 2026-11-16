@@ -16,6 +16,7 @@ Customers can pay their digital invoice through Sawfish by:
 - Tap to Pay
 - Apple Pay
 - Google Pay
+- Direct debit
 
 Each method is enabled per account (through our merchant partners), so which ones your customers see depends on your Sawfish account setup. A payment taken this way flows automatically: Sawfish marks the invoice paid, Turfware shows the order paid within ~1 minute, and Sawfish posts the payment to your accounting system on the next sync.
 
@@ -31,11 +32,13 @@ When you record a manual payment, complete the popup with the payment details �
 
 ![The Payment Status Manual Change popup — payment method, date, reference and notes](../assets/pa-manual-payment-modal.png)
 
+If the order has no invoice yet (or only its deposit invoice), Turfware first creates and approves the invoice in Sawfish, then marks it paid. On an order with a deposit, that's the final invoice with its *Less deposit Paid* line (see [What goes on the invoice](what-goes-on-the-invoice.md#the-deposit-invoice)). This needs an email address on the customer's Sawfish client; without one the invoice is created but the payment isn't recorded, and Turfware shows an error.
+
 Turfware then:
 
-- marks the Sawfish invoice as paid — which stops Sawfish's automatic payment-reminder emails to the customer,
+- marks the Sawfish invoice as paid — which stops Sawfish's automatic payment-reminder emails to the customer — and Sawfish records the payment against the invoice in your accounting system,
 - emails the record to your accounts email (set in [Company Information](../web-app/turfware-setup/farm-setup/company-information.md)), and
 - saves it to the order's Documents tab.
 
 !!! warning "The money still has to be reconciled"
-    A manual payment does not post the money to your accounting system — it's an operational record that tells Turfware (and Sawfish) the order is paid so work can continue and reminders stop. The actual money must still be reconciled in your accounting system by your bookkeeper (cash till balanced, merchant / terminal statement, etc.). This is deliberate: it gives you two layers of control on payments taken outside the normal Sawfish rails.
+    A manual payment is applied to the invoice in your accounting system (MYOB or Xero), so the invoice shows as paid there too. The money itself didn't come through Sawfish, so your bookkeeper still has to match that payment against the actual takings in your accounting system's bank reconciliation (cash till balanced, merchant / terminal statement, etc.).

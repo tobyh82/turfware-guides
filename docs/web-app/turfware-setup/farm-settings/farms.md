@@ -13,21 +13,21 @@ Left-hand navigation → Farm Settings → Farms. Click Create to add a farm, or
 ## Farm details
 
 - Name *(required)*, Short Name, Status (set Published to use it), and Notes.
-- [Farm Group](farm-groups.md) — the group this farm belongs to.
+- [Farm Group](farm-groups.md) — the group this farm belongs to. On a new farm, set the Farm Group after the first Save, as a group picked before then isn't kept.
 - **Street Address and Exact Address** — with a Google map; drag the pin to set the precise location.
 
-At a glance the farm shows Total Paddocks, Total Ha (and m²), Active Ha, and the number of Varieties across its paddocks.
+Once the farm has been saved, it shows Total Paddocks, Total Ha (and m²), Active Ha, and the number of Varieties across its paddocks, plus a Variety Breakdown table.
 
 ![Farm — details, address and paddocks](../../../assets/fs-farms.png)
 
 ## Paddocks
 
-A farm's turf is recorded by paddock. Click Add Paddock and set:
+A farm's turf is recorded by paddock. The Paddocks section appears once the farm has been saved. Click Add Paddock and set (every field is required):
 
-- Paddock Name.
+- Name — the paddock name.
 - **Turf Variety** — the [turf](turf-varieties.md) grown in this paddock.
-- Ha Available and SQM.
+- **Hectares** — Turfware works out the m² for you.
 - **Planting Date and Available Date** — when it was planted and when it's ready to harvest.
 - **Status** — Active, Fallow or Harvested.
 
-Edit or delete a paddock from its row. Paddocks feed the farm's totals and give you a variety-by-variety view of what's growing and when it's available.
+Edit or delete a paddock from its row. To remove a farm, use the Delete button on its page (farms aren't archived). Paddocks feed the farm's totals and give you a variety-by-variety view of what's growing and when it's available.

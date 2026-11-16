@@ -21,7 +21,7 @@ The connection uses three credentials, issued by Sawfish:
 - API Key
 - Webhook Key
 
-Enter them and click Save, then Verify Sawfish Connection to confirm Turfware can talk to Sawfish.
+Enter them and click Save, then Verify Sawfish Connection to confirm Turfware can talk to Sawfish. Verifying also syncs your Sawfish items and account codes into Turfware — these fill the Sawfish Item and Account Code dropdowns on Company Information, Turf, Products and Services. Run it again whenever you add items or accounts in Sawfish, so they show up in Turfware.
 
 !!! warning "Treat these like passwords"
     The Client ID, API Key and Webhook Key are credentials. Don't share them or screenshot this page — anyone with them can access your Sawfish account.
@@ -57,7 +57,7 @@ Sawfish only sends **approved** invoices. A draft is never sent — from Turfwar
 
 - **Generate invoice** on an order gives you three choices: **Draft**, **Approve only**, or **Approve & send**. Draft is safe — nothing goes out. Approve only makes it *Pending*, so Sawfish emails it within the hour. Approve & send emails it straight away.
 - **Approve** and **Send** on an existing invoice do the same two things respectively. Editing an invoice doesn't change whether it's approved.
-- **Sending Invoice Automation** (see [Company Information](company-information.md#sending-invoice-automation)) sends the invoice for every confirmed order on its delivery date — **including one you left as a draft**, and without anyone approving it. If you use the automation, don't rely on "draft" to hold an invoice back on a confirmed order.
+- **Sending Invoice Automation** (see [Company Information](company-information.md#sending-invoice-automation)) sends the invoice for every confirmed order on its scheduled day (the set number of days before or after delivery) — **including one you left as a draft**, and without anyone approving it. If you use the automation, don't rely on "draft" to hold an invoice back on a confirmed order.
 
 ### Turning off emails and SMS for a customer
 
@@ -71,7 +71,7 @@ While these are off, Sawfish's automatic sending and its reminders skip that cus
 
 !!! note "Two things to know about the switch"
     - **It stays off until you turn it back on** — it isn't a one-off skip. To resume, go back to the customer's Communication Settings and switch it on.
-    - **An explicit Send turns it back on.** If anyone clicks Send on an invoice — in Sawfish, or Send / Approve & send in Turfware, or the delivery-date automation runs — Sawfish switches that customer's Email notifications on again and sends. The switch protects against the automatic sender and reminders, not against a deliberate send.
+    - **An explicit Send turns it back on.** If anyone clicks Send on an invoice — in Sawfish, or Send / Approve & send in Turfware, or Sending Invoice Automation runs — Sawfish switches that customer's Email notifications on again and sends. The switch protects against the automatic sender and reminders, not against a deliberate send.
 
 If the toggles are greyed out, email or SMS is switched off for your whole business under Sawfish's **Settings → Invoice Settings**. (The per-event switches under **Settings → Invoice Notifications** — *Invoice approved and sent*, *Invoice paid*, *Statement* — control which messages go, not whether a customer is contacted at all.)
 
@@ -80,7 +80,7 @@ If the toggles are greyed out, email or SMS is switched off for your whole busin
 | I want to… | Do this |
 |---|---|
 | Send an invoice to a customer | Approve it in Turfware or Xero. Sawfish sends it within the hour. |
-| Prepare an invoice without sending it | Leave it as a draft — and make sure Sending Invoice Automation won't pick the order up on its delivery date. |
+| Prepare an invoice without sending it | Leave it as a draft — and make sure Sending Invoice Automation won't pick the order up on its scheduled day. |
 | Hold a customer's invoices until later | Leave them as drafts, or switch off their Email and SMS notifications in Sawfish. |
 | Stop all Sawfish messages to one customer | Clients → the customer → Client Details → Communication Settings → switch off Email and SMS notifications. |
 | Resume messages to that customer | Same place — switch them back on. |
@@ -95,7 +95,7 @@ Because it was approved in Xero and hadn't been emailed — Sawfish sends every 
 Sawfish tried to send an approved invoice but the customer's record had no email address — typically a customer created in Xero without one. Add the address under the customer's Client Details (or add a recipient on the invoice) and send it again. If you didn't intend it to go, switch off the customer's notifications instead. While you're there, check their payment terms: a customer with no terms set gets invoices that are due the day they're issued, so reminders start immediately.
 
 **Will Sawfish send a draft I generate in Turfware for review?**
-No — unless Sending Invoice Automation is on and the order is confirmed with a delivery date, in which case the automation sends it on that date regardless.
+No — unless Sending Invoice Automation is on and the order is confirmed with a delivery date, in which case the automation sends it on its scheduled day regardless.
 
 **I turned off a customer's emails last month. Do I need to do it again?**
 No, it stays off — but note that a deliberate Send on one of their invoices switches it back on.

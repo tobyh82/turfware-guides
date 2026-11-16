@@ -9,9 +9,11 @@ title: "Adding a customer"
 On the Customers page, click the green New Contact button (top right).
 
 !!! tip "Bulk import"
-    Click the dropdown arrow next to New Contact and choose Import Contact – CSV to bulk-import customers from a spreadsheet.
+    Click the dropdown arrow next to New Contact and choose Import Contacts - CSV to bulk-import customers from a spreadsheet. The dropdown (with Import and Export Contacts - CSV) shows for Administrators only.
 
-Complete the customer's details. Two fields matter most:
+Complete the customer's details. You must fill in First Name, Last Name, Email, Segment and Organisation Type, plus Business Name for a Company. The email can't already belong to another Turfware customer, and a business name can't be used twice.
+
+Three fields matter most:
 
 - **Market Channel** — where the customer came from (Web Enquiry, Referral, and so on), set once here beside Segment and recorded on the customer. The list of channels is managed under System Settings → [Market Channels](../turfware-setup/farm-setup/market-channels.md). *New orders will pick this up automatically in a coming update.*
 - **Organisation Type** — Company or Individual. This dictates how the customer is set up in your accounting system (Sawfish) and how you search for them in Turfware (business name vs a person's name).
@@ -23,7 +25,7 @@ Complete the customer's details. Two fields matter most:
 
 When you press Save, Turfware checks the new customer against existing customers in the Turfware / Sawfish database to make sure you're not creating a duplicate.
 
-If it finds a possible match, the Confirm Sawfish Link window appears, listing the Sawfish clients that look similar — with green ticks showing which details match (name, first name, last name):
+If it finds a possible match, the Confirm Sawfish Link window appears, listing the Sawfish clients that look similar — with green ticks showing which details match (name, first name, last name, email):
 
 - If one of them is this customer, click Link this Sawfish client on that row — the Turfware customer is linked to the existing Sawfish client, so invoices sync to the right account.
 - If it's genuinely a new customer, click Create new Sawfish client.

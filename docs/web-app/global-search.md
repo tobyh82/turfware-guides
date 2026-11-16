@@ -4,7 +4,7 @@ title: "Global Search"
 
 # Global Search
 
-Global Search is the fastest way to get to any record in Turfware. Open it from any screen, start typing, and jump straight to a customer, order, quote, invoice or turf variety — no clicking back through menus and lists to find what you need.
+Global Search is the fastest way to get to any record in Turfware. Open it from any screen, start typing, and jump straight to a customer, order, quote, invoice, delivery address or turf variety — no clicking back through menus and lists to find what you need.
 
 ## How to open it
 
@@ -23,12 +23,13 @@ Two ways, from anywhere in the web app:
 
 You can search by:
 
-- **Customer** — business or contact name.
-- **Order** — order number, or the customer on it.
-- **Quote** — quote number, or the customer on it.
+- **Customer** — business or contact name, email, phone or ABN.
+- **Order** — order number, or the customer on it, or the site contact's name or phone.
+- **Quote** — quote number or PO number.
 - **Invoice** — invoice number.
 - **PO / reference** — the customer's purchase-order or reference number.
-- **Turf variety** — by name.
+- **Delivery address** — the street, suburb or postcode an order is going to.
+- **Turf variety** — by name, abbreviation or full name.
 
 ## Reading the results
 

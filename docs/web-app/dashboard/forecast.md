@@ -12,11 +12,11 @@ Top navigation → Forecast.
 
 ## The three forecasts
 
-Each table lists the coming 7 days across the top (day and date); the figures run down the side. Where there are orders, they break down by turf variety.
+Each table lists the coming days across the top (day and date), starting today and skipping Sundays; the figures run down the side. Only confirmed orders count, placed on their delivery date.
 
-- **Order Forecast** — Total M² booked per day.
+- **Order Forecast** — M² booked per day, broken down by turf variety, with a Total M2 row.
 - **Delivery Forecast** — No. of Orders and No. of Pallets per day.
-- **Laying Forecast** — No. of Orders and Total SQM per day.
+- **Laying Forecast** — No. of Orders and Total SQM per day, counting Supply & Lay orders only.
 
 ![Forecast — 7-day Order, Delivery and Laying tables](../../assets/dashboard-forecast.png)
 
@@ -25,4 +25,4 @@ Each table lists the coming 7 days across the top (day and date); the figures ru
 
 ## Outstanding payments
 
-The same screen (headed Payments / Forecast) also carries an Outstanding Payments table for chasing money owed. Each row shows the order number, customer name, delivery date, due date, invoice amount and payment status. Use the green export button to download the list as a CSV.
+The same screen (headed Payments / Forecast) also carries an Outstanding Payments table for chasing money owed. Each row shows the order number, customer name, delivery date, due date, invoice amount and payment status. An order is listed when it's Unpaid, or when it's on Terms and its invoice is due today. Use the green export icon to download the list as a CSV (`outstanding_orders_<timestamp>.csv`).

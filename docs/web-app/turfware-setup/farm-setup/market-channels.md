@@ -18,4 +18,6 @@ Channels are chosen on the customer's record — see [Adding a customer](../../c
 
 That's all a channel needs. It then appears in the Market Channel dropdown on orders and customers.
 
+To remove a channel, open it and click Delete.
+
 ![Market Channels — the list of channels](../../../assets/ss-market-channels.png)

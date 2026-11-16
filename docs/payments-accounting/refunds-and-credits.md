@@ -25,10 +25,15 @@ Same process, but keep the order live and matched on the Turfware side:
 
 ## Refunding a card payment
 
-A card payment taken through Sawfish can be refunded back to the customer's card from Sawfish's Payments screen — but only within a 48-hour window. Sawfish transfers card funds out of the card wallet every two days, so after that the direct card refund is no longer available.
+A card payment taken through Sawfish can be refunded back to the customer's card from Sawfish's Payments screen — but only until the funds have been paid out to your bank account, usually about two days after the payment. Once the payment has been paid out, the direct card refund is no longer available.
 
-To do it: in Sawfish go to Payments, find the transaction, and click Refund. (Refunds must be enabled on your account — they're off by default.)
+To do it: in Sawfish go to Payments, find the transaction, and click Refund. (Refunds must be enabled on your account — they're off by default.) A refund also needs:
+
+- a card saved in Sawfish under Settings → Account Settings → Billing, and
+- enough cleared funds in your Sawfish wallet to cover the refund — if there isn't enough yet, try again once the balance covers it.
+
+A service fee may be charged on the refund.
 
 For the step-by-step in Sawfish, see [Payments and transactions](https://help.sawfish.com.au/getting-paid/payments-and-transactions/) in the Sawfish help centre.
 
-Outside that 48-hour window — or where the customer paid in person by Tap to Pay, Apple Pay or Google Pay — the card can't be refunded in Sawfish. Process the refund through your EFTPOS terminal, or as a credit in your accounting system (see above).
+Once the funds have been paid out — or where the customer paid in person by Tap to Pay, Apple Pay or Google Pay — the card can't be refunded in Sawfish. Process the refund through your EFTPOS terminal, or as a credit in your accounting system (see above).

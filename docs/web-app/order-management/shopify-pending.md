@@ -29,7 +29,7 @@ The usual cause is a product-mapping gap: a Shopify product (variant) that isn't
 
 1. Open the order and check the lines against the Shopify order.
 2. Fix the product mapping (link the Shopify product to the correct Turfware product) and correct any missing details.
-3. Once the order is complete and the values reconcile, confirm it — it drops off this screen and continues through the workflow to [Orders Confirmed](orders-confirmed.md) and on to harvest and delivery.
+3. Once the order is complete and the values reconcile, confirm it (an Administrator or super user changes the Status, or anyone records a payment) — it drops off this screen and continues through the workflow to [Orders Confirmed](orders-confirmed.md) and on to harvest and delivery.
 
 !!! tip "Prevention"
     Keeping every Shopify product correctly linked to its Turfware product (in the product setup) means online orders reconcile automatically and rarely stop here.

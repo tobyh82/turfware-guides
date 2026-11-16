@@ -9,7 +9,7 @@ Turfware doesn't keep your books — it works alongside two other systems. Under
 ## The three systems
 
 - **Turfware** — your operational system: orders, harvest, delivery, and the operational order status.
-- **Sawfish** — the invoicing & payments hub: it generates the invoice, takes customer payments (card, PayTo, PayID, Tap to Pay, Apple Pay and Google Pay), and sits between Turfware and your accounting system.
+- **Sawfish** — the invoicing & payments hub: it generates the invoice, takes customer payments (card, PayTo, PayID, direct debit, Tap to Pay, Apple Pay and Google Pay), and sits between Turfware and your accounting system.
 - **Your accounting system** — MYOB (or Xero): your books, and the source of truth for the invoice and its payments.
 
 ## How they connect
@@ -20,6 +20,8 @@ Turfware doesn't keep your books — it works alongside two other systems. Under
 ## In this section
 
 - [How the sync works](how-the-sync-works.md) — the direction and timing of every sync.
+- [What goes on the invoice](what-goes-on-the-invoice.md) — which order field ends up on which invoice line, and the codes each line posts to.
 - [Recording payments](recording-payments.md) — Sawfish payment methods, and manual (off-rails) payments.
 - [Changing a paid order](changing-a-paid-order.md) — amending or increasing an order after it's invoiced or paid.
 - [Refunds & credits](refunds-and-credits.md) — the recommended refund process.
+- [Cancelling & voiding](cancelling-and-voiding.md) — voiding an invoice and closing an order that isn't going ahead.

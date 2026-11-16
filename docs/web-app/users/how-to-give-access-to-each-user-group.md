@@ -12,8 +12,11 @@ A user's access is set on their user record (Users → User Management → open 
 
 ![The access sections on a user record — Web Portal Access, App Access, Carrier Account and Tags](../../assets/users-access-sections.png)
 
-For a Carrier user, a **Carrier Account** section links them to the carrier account they belong to.
+For a Carrier user or a Delivery App user, a **Carrier Account** section links them to the carrier account they belong to (required for both).
 
 See [User Roles](user-roles.md) for exactly what each Web Portal Access level and app covers.
 
 To change what someone can do, open their user record and adjust these three sections — then Update User.
+
+!!! warning "Leave Role Management alone"
+    Users → Role Management lists the roles behind these options and has a permissions screen, but it doesn't control what anyone sees: the menus are fixed to each access level. Editing, renaming or creating roles there changes nothing useful and can break people's access. Set access on the user record instead.

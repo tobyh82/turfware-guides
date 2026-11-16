@@ -28,4 +28,8 @@ The Turfware web admin — where you plan operations, create and manage orders, 
 
 </div>
 
-Use the left-hand menu to browse everything in the Web App — Order Management, Customers, Logistics, Reports, Users and Turfware Setup.
+## Getting around
+
+The **left-hand menu** holds everything in the Web App: Customers, Order Management, Operations, Logistics, Reports, Deleted, Users, Farm Settings, System Settings and Notifications. Below those, **Sawfish Payments** opens your Sawfish invoicing site in a new tab, and **Help Centre** opens this manual. What you see depends on your login; for example, Reports, Farm Settings, System Settings and Notifications are for Administrators.
+
+The **top bar** has the [dashboards](dashboard/index.md) (Planner, Cut Sheet, Forecast and, for Administrators, Sales), the [search](global-search.md) icon (⌘ K or Ctrl + K), a **Create Order** button and your account menu, where you'll find **2FA Settings** and **Logout**.

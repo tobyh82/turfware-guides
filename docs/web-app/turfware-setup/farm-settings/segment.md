@@ -15,7 +15,7 @@ Left-hand navigation → Farm Settings → Segments. Click Create Segment to add
 Details
 
 - **Name and Status** — set Status to Published to make the segment usable.
-- **Sawfish Tracking Category Item** — links the segment to a Sawfish tracking category, so sales by segment report correctly in your accounts.
+- **Sawfish Tracking Category Item** — links the segment to a Sawfish tracking category, so turf sales by segment report correctly in your accounts. Only the turf lines on an invoice are tagged; product, service, freight and laying lines are not.
 
 Turf & turf care pricing
 
@@ -23,11 +23,12 @@ Turf & turf care pricing
 
 Laying (installation) pricing
 
-- Laying Rate, Laying Flat Rate and Laying Min Sqm — the installation rates applied for orders on this segment.
+- Laying Rate, Laying Flat Rate and Laying Min Sqm — the installation rates applied for orders on this segment. Laying Rate and Laying Flat Rate are required.
+- If the order's turf is at or below the Laying Min Sqm, the Laying Flat Rate is charged. Above it, the charge is the order's m² × the Laying Rate.
 
 Special pricing — optional overrides
 
-- Turf Special Pricing and Turf Care Special Pricing — override the blanket discount for specific varieties or products. Pick the product, set a discount as a % or $ (toggle), and click Add (e.g. Sir Grange 15%, Winter Green Couch $1).
+- Turf Special Pricing and Turf Care Special Pricing — override the blanket discount for specific varieties or products. These sections appear once the segment has been saved. Pick the product, set a discount as a % or $ (toggle), and click Add (e.g. Sir Grange 15%, Winter Green Couch $1).
 
 ![Segment edit — pricing tier setup](../../../assets/fs-segment.png)
 

@@ -51,7 +51,7 @@ nav:
     - web-app/index.md
     - "Getting around":
       - "Global Search": web-app/global-search.md
-      - "How to use lists": web-app/how-to-use-lists/index.md
+      - "How to use lists": web-app/how-to-use-lists.md
       - "Dashboard":
         - web-app/dashboard/index.md
         - "Planner": web-app/dashboard/planner.md
@@ -78,6 +78,7 @@ nav:
         - "Payment Methods": web-app/turfware-setup/farm-setup/payment-methods.md
     - "Users":
       - "Create a user": web-app/users/create-a-user.md
+      - "Managing users": web-app/users/managing-users.md
       - "User Roles": web-app/users/user-roles.md
       - "How access works": web-app/users/how-to-give-access-to-each-user-group.md
     - "Customers":
@@ -106,6 +107,8 @@ nav:
       - "Pickup": web-app/logistics/pickup.md
       - "How to use the routing feature": web-app/logistics/scheduling/how-to-use-the-routing-feature.md
       - "How to use the scheduler": web-app/logistics/scheduling/how-to-use-the-scheduler.md
+      - "Third-party carriers": web-app/logistics/third-party-carriers.md
+      - "Guide for carriers": web-app/logistics/carrier-guide.md
     - "Payments & Accounting":
       - payments-accounting/index.md
       - "How the sync works": payments-accounting/how-the-sync-works.md
@@ -130,3 +133,4 @@ nav:
   - "General":
     - general/index.md
     - "Turfware Glossary": general/turfware-glossary.md
+    - "Order & payment statuses": general/order-and-payment-statuses.md

@@ -16,4 +16,6 @@ Left-hand navigation → System Settings → Payment Methods. Click Create Payme
 
 The method is then selectable when [recording a payment on an order](../../order-management/creating-and-managing-an-order.md#moving-the-order-through-the-workflow).
 
+To remove a method, open it and click Delete.
+
 ![Payment Methods — the list of methods](../../../assets/ss-payment-methods.png)

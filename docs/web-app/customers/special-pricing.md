@@ -15,7 +15,7 @@ Open the customer → Pricing tab.
 
 ## Turn it on
 
-Special pricing is off by default. Switch the Special Pricing toggle on (top right of the tab) to activate it.
+Special pricing is off by default. Switch the Special Pricing toggle on (top right of the tab) to activate it. The toggle saves the moment you flip it — you'll see *Activate Special Pricing* (or *Deactivate Special Pricing* when you switch it off).
 
 ## Set the prices
 
@@ -27,4 +27,4 @@ With it on, add pricing in three sections — each shows the Custom Price agains
 
 ![Pricing tab — special turf, turf care and freight pricing](../../assets/customer-pricing.png)
 
-Save your changes. From now on, this customer's orders use these rates instead of the standard ones.
+Each price is saved when you click Save in its Add window — there's no separate Save for the page. From then on, this customer's orders use these rates instead of the standard ones.

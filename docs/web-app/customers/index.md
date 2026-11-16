@@ -14,10 +14,12 @@ Left-hand navigation → Customers.
 
 The Customers page lists every customer in Turfware. From here you can:
 
-- Search for a customer by name.
-- Click any row to open that customer's [summary](customer-summary.md).
-- See a customer's status at a glance — the Status column shows Active or Archived.
+- Search for a customer by name, business name, email or phone.
+- Filter the list by **Segment**, or flip **Special pricing** to show only customers with special pricing switched on.
+- Click a customer's name to open their [summary](customer-summary.md).
+- See each customer at a glance — the columns show Status (Active or Archived), Address, Email, Phone, Last Order Date, **They Owe** (invoiced amounts not yet due) and **Overdue** (invoiced amounts past their due date). They Owe and Overdue are worked out from the customer's invoices, the same way as the boxes on their [Billing](billing.md) tab.
 - **Add a new customer** — the green New Contact button (top right). See [Adding a customer](adding-a-customer.md).
+- **Import or export customers** (Administrators only) — click the dropdown arrow next to New Contact. *Import Contacts - CSV* bulk-imports customers from a spreadsheet; *Export Contacts - CSV* downloads all your customers (name, email, phone, business name, segment and site contact) as a CSV file. The export includes every customer, archived ones too, whatever search or filter is on the list.
 
 ![Customers list view](../../assets/customer-list.png)
 

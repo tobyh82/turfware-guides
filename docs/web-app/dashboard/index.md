@@ -6,11 +6,13 @@ title: Dashboards
 
 Turfware's dashboards give you an at-a-glance read on the business — accessed from the top navigation bar. Each one answers a different question.
 
+The Cut Sheet is the page you land on after logging in. Cut Sheet and Forecast are shown to Administrator, Super User and User logins; Sales is shown to Administrators only.
+
 <div class="grid cards" markdown>
 
 -   __[Planner](planner.md)__
 
-    Forward capacity — trucks, pallets, drops and orders across the next four weeks.
+    Forward capacity — trucks, pallets, drops and orders across four weeks from this Monday.
 
 -   __[Cut Sheet](cut-sheet.md)__
 
