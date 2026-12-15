@@ -32,6 +32,8 @@ Send Quote never sends an SMS, in Testing or Active.
 !!! warning "Set it back to Active"
     A template left in Testing keeps sending to your test address only. Customers get nothing from it until you set it to **Active**.
 
+![Confirm Order with the template in Testing — the yellow banner names the test email it goes to instead](../../assets/confirmation-testing-mode.png)
+
 ## Email
 
 - **Send Email** — toggle the email on or off.

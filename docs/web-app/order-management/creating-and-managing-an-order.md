@@ -116,6 +116,8 @@ Nothing else changes. The driver's docket, the Delivery App and the customer's e
 
 The switch is hidden while **Multi-leg freight** is on, and switching Multi-leg freight on clears the forward-to fields. Switching it off also clears them.
 
+![Customer's own freight from this address — the freight company, and who, where and which phone it is forwarded to](../../assets/order-forward-to.png)
+
 ### Products & Services
 
 What's available here is set by System Settings → Company Information → [Order Settings](../turfware-setup/farm-setup/company-information.md#order-settings) — only the products and services you've enabled appear.
@@ -153,6 +155,8 @@ What's available here is set by System Settings → Company Information → [Ord
 ### The same item on several lines {#same-item-several-lines}
 
 You can add the same turf, product or service on more than one line, for example the same product at two prices, or one variety cut from two farms. Each line keeps its own quantity, price and discount. The Order Summary shows every line, the totals add them all up, and each line goes on the invoice as its own line. Deleting one of the lines removes only that line. This works the same on quotes.
+
+![The same turf on two lines, each from a different farm](../../assets/order-same-item.png)
 
 ### Order Summary
 
@@ -230,6 +234,8 @@ What happens to the order's status:
 
 The button disappears once the order is Paid or a payment has been recorded this way. If the order has more than one open invoice, the popup asks you to record each invoice's payment on the Invoicing tab instead. Record later payments with **Record payment** on the [Invoicing tab](#invoicing-tab). For part payments and what the customer's balance shows, see [Recording payments](../../payments-accounting/recording-payments.md#part-payments).
 
+![Payment Status with what has been paid and what is still owing, and the Received Payment button](../../assets/pa-received-payment.png)
+
 ### Mark as lost
 
 If an order isn't going ahead, an Administrator or super user changes its Status to **Lost** and clicks Save changes — it's closed and archived but kept for reporting and marketing. A Lost order is never billed again: **Send Balance Invoice** and the balance and credit-note banners don't appear on it. See [Lost](lost.md).
@@ -301,6 +307,8 @@ What happens next:
 
 The balance is invoiced later with [Send Balance Invoice](#send-balance-invoice).
 
+![Send deposit invoice — the deposit amount and the email before it is sent](../../assets/order-deposit-invoice.png)
+
 ### Send balance invoice {#send-balance-invoice}
 
 Bills what's left on an order that has already been part-invoiced: the balance after a deposit, or the extra when a paid order grows. It's shown when all of these are true:
@@ -346,6 +354,8 @@ Two controls sit beside the order number at the top of the order:
 
 **Unlocking a paid order.** On an order whose payment status is Paid, Administrators, super users and users can unlock it. First a **Paid Order** popup reminds you: *This order is paid. If the total goes up, you'll be offered a balance invoice. If it goes below what was invoiced, a credit note is needed in your accounting system. Unlock the order?* Click **Unlock** to go on. See [Changing a paid order](../../payments-accounting/changing-a-paid-order.md) for the whole process.
 
+![The Paid Order reminder shown before a paid order unlocks](../../assets/order-paid-unlock.png)
+
 
 !!! tip "Looking for the proof of delivery?"
     Once a driver has marked the order delivered, the delivery photo and the customer's signature are on the **Documents** tab (listed as *delivery_verification* and *delivery_signature*), and the status at the top right reads **Delivered**. See [what happens when an order is marked delivered](../../delivery-app/delivering-an-order.md#what-happens-when-you-mark-it-delivered).
@@ -389,10 +399,12 @@ The Action button reads **Approve and Send** on a draft, **Send** if the invoice
 - **Record payment** — on any approved invoice with something still owing (never on a draft). See [Recording payments](../../payments-accounting/recording-payments.md#part-payments).
 - **Void Invoice** — only once the order is Lost.
 
+![Record payment on one invoice — the amount owing, method, date and reference](../../assets/order-record-payment.png)
+
 A paid invoice shows only **View Invoice** and **Print**.
 
 **Print** opens the invoice PDF in a new tab. Sawfish remakes the PDF after each sync with your accounting system, so the tab may show *Preparing the invoice PDF…* for a few seconds first. If it still isn't ready, you see *Sawfish is still preparing the invoice PDF. Try Print again in a minute.* If your browser blocks the new tab, a message gives you an **Open the invoice PDF** link instead.
 
-![Invoicing tab — Sawfish status, invoice status, amounts, and Resend / View / Print](../../assets/order-invoicing-tab.png)
+![Invoicing tab — the invoice, its payments, and the Resend menu with View Invoice, Print, Tap to Pay and Record payment](../../assets/order-invoicing-tab.png)
 
 **Link an existing Sawfish invoice.** If an invoice for this order was raised directly in Sawfish — a deposit or completion invoice done by hand — the order shows *No Invoice Created*. Click **Link Sawfish Invoice** (top of the tab) and search by invoice number, reference or client name to attach it. Turfware keeps a nightly snapshot of Sawfish invoices that aren't linked to any order, so the one you want is there to pick. Once linked it behaves like an invoice Turfware generated: it's on the customer's Billing tab and in their balance.

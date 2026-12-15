@@ -27,6 +27,8 @@ The carrier's details and its trucks.
 
 ![Carrier — Administration tab: details, the Depot block with its map pin, and the Trucks capacity table](../../../assets/fs-carrier-administration.png)
 
+![Carrier details — Short Name for the Harvesting App, and Show Driver Names in the Harvesting App](../../../assets/carrier-admin.png)
+
 ### Depot
 
 !!! warning "Only fill this in if orders are dropped at this carrier's yard to be delivered from there"
@@ -107,6 +109,8 @@ Each driver row has an Actions menu:
 - If the template is set to Testing, the invitation goes to your testing email and phone instead.
 
 Administrators, super users and the carrier's own login can send it. A carrier can only invite its own drivers.
+
+![A driver's Actions menu with Send delivery app invitation](../../../assets/carrier-drivers.png)
 
 ## Details tab
 

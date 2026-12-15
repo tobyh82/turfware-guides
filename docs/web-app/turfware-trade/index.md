@@ -64,6 +64,8 @@ Price changes reach the buyer on their own. This includes a change to the turf's
 
 Volume pricing rules are not part of the agreed price.
 
+![The customer's Turfware Trade tab — the turf you share, the segment price, a special price, and what they pay](../../assets/customer-trade-tab.png)
+
 ## Connect the buyer and supplier {#connect}
 
 ### In the supplier's Turfware: make the code {#make-code}
@@ -75,6 +77,8 @@ Volume pricing rules are not part of the agreed price.
 The code includes your Turfware address, for example `farm.turfware.com.au/TW-7K4F-92QD`. It works once and expires after 7 days. The tab shows the expiry date.
 
 The code is shown only once. If it is lost, click **Make a new code**. The old code then stops working. While a code is waiting, the tab shows **Code not used yet**.
+
+![A connection code made on the Turfware Trade tab, with Copy and the date it expires](../../assets/trade-make-code.png)
 
 ### In the buyer's Turfware: enter the code {#enter-code}
 
@@ -88,6 +92,10 @@ Turfware opens the supplier's page so you can match the turf. In the Farms list,
 In the supplier's Turfware, the customer's tab now shows **Connected**.
 
 A connected supplier is not one of your farms. It has no address, paddocks or farm group. It stays off your cut sheet, scheduling lists, farm groups and the Harvesting App.
+
+![Entering the supplier's connection code under Farms → Turfware Trade](../../assets/trade-enter-code.png)
+
+![The Farms list — the connected supplier shows Turfware Trade · Connected and how many turf are matched](../../assets/trade-farms-list.png)
 
 ## Match the turf {#match-turf}
 
@@ -106,6 +114,10 @@ The right-hand **Turfware Trade** card shows the supplier's Turfware address, wh
 
 !!! tip
     A turf's **Default farm** can be a connected supplier, for a turf you have matched to that supplier. Set it on the turf (Farm Settings → [Turf](../turfware-setup/farm-settings/turf-varieties.md)). A line filled in this way still waits for you to send it.
+
+![Matching the supplier's turf to yours, with your cost per m² and Matched / Not matched](../../assets/trade-match-turf.png)
+
+![The Turfware Trade card — the supplier's Turfware address, when you connected, and turf matched](../../assets/trade-supplier-card.png)
 
 ## Send an order to the supplier {#send-order}
 

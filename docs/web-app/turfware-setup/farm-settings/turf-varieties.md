@@ -59,6 +59,8 @@ Whether the cut sheet and pallet labels split these figures per pallet is set by
 - With [Turfware Trade](../../turfware-trade/index.md#match-turf) switched on, the default farm can be a connected supplier.
 - Set it so that farm group cut-offs and [capacity per farm group](farm-groups.md#capacity-per-farm-group) apply to lines nobody gave a farm.
 
+![The turf form with a Default farm picked under Cutting](../../../assets/turf-default-farm.png)
+
 ## 5. Status
 
 - **Draft** — still being set up; does not appear on orders.

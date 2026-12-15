@@ -78,6 +78,8 @@ Next to Add Truck, the **Dockets and reports** menu produces paperwork for the s
 - **Transport report — PDF**
 - **Freight booking CSV** — the file you import into your carrier's booking system.
 
+![Routing — the Dockets and reports menu: Day docket, Transport report (Excel or PDF) and Freight booking CSV](../../../assets/routing-dockets-menu.png)
+
 ### Day docket {#day-docket}
 
 The day docket only holds orders that are on a truck. Like **Generate Docket**, it needs every truck's Leave Depot time and every drop's ETD first.
