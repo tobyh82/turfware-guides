@@ -162,7 +162,7 @@ Plain-language definitions of the terms used across Turfware — the web app, th
 
 **Turfware** — The turf-management platform this manual covers, spanning orders, customers, harvesting, delivery, logistics, reporting and payments.
 
-**Turfware Trade** — A wholesale agreement between two Turfware businesses, where one orders turf from the other through Turfware. See [Turfware Trade](../web-app/turfware-trade/index.md).
+**Turfware Trade** — Connects two Turfware businesses for wholesale orders: the buyer places an order and it is pushed to the supplier to fulfil. See [Turfware Trade](../web-app/turfware-trade/index.md).
 
 ## U
 

@@ -4,44 +4,44 @@ title: "Turfware Trade"
 
 # Turfware Trade
 
-Turfware Trade connects two businesses that both use Turfware, so one can fill the other's wholesale orders. Orders are pushed from one business to the other for fulfilment, with no purchase orders, emails or back and forth.
+Turfware Trade connects two businesses that both use Turfware, so one can fill the other's wholesale orders. The buyer places an order and it is pushed to the supplier to fulfil, with no purchase orders, emails or back and forth.
 
 Client information is never shared. The supplier only gets the order to fulfil and the delivery details.
 
-This page covers both sides. For what the supplier site does with an order once it arrives, see [Supplying through Turfware Trade](supplier-side.md).
+This page covers both sides. For what the supplier does with an order once it arrives, see [Supplying through Turfware Trade](supplier-side.md).
 
 ## How it works {#how-it-works}
 
-1. The supplier site shares turf and agreed prices with the ordering site, and makes a one-time connection code.
-2. The ordering site enters the code. The supplier is added to its Farms list.
-3. The ordering site matches each of the supplier's turf to one of its own.
-4. On an order, the ordering site picks the supplier as the farm on a turf line. When it saves, it sends those lines to the supplier.
-5. The lines arrive on the supplier site as a Pending order. From then on, changes go both ways when either side saves.
-6. The supplier's run, ETA and proof of delivery come back to the ordering site.
+1. The supplier shares turf and agreed prices with the buyer, and makes a one-time connection code.
+2. The buyer enters the code. The supplier is added to its Farms list.
+3. The buyer matches each of the supplier's turf to one of its own.
+4. On an order, the buyer picks the supplier as the farm on a turf line. When it saves, it sends those lines to the supplier.
+5. The lines arrive in the supplier's Turfware as a Pending order. From then on, changes go both ways when either side saves.
+6. The supplier's run, ETA and proof of delivery come back to the buyer.
 
 A mixed order is normal. Some lines can come from your own farm and some from a supplier. Only the supplier's lines are sent.
 
 ## Switch it on {#switch-on}
 
-Turfware Trade is switched on per site. Both partners need it on. Ask Turfware support to switch it on for your site.
+Turfware Trade is switched on per business. Both the buyer and the supplier need it on. Ask Turfware support to switch it on for your business.
 
 When it is on, an admin or super user sets up the agreement:
 
-- On the supplier site: a **Turfware Trade** tab on the customer record.
-- On the ordering site: a **Turfware Trade** button on Farm Settings → Farms.
+- In the supplier's Turfware: a **Turfware Trade** tab on the customer record.
+- In the buyer's Turfware: a **Turfware Trade** button on Farm Settings → Farms.
 
 Other users don't see these. Anyone who can edit orders can send lines to a connected supplier.
 
 !!! note
-    Both sites must run on their public https address. If one doesn't, the connection is refused with "The Turfware address must start with https." Turfware support can check this when they switch Turfware Trade on.
+    Both Turfware accounts must run on their public https address. If one doesn't, the connection is refused with "The Turfware address must start with https." Turfware support can check this when they switch Turfware Trade on.
 
 ## Agreed prices {#agreed-prices}
 
-The supplier site sets the prices. The ordering site can't set or change a price on the supplier's order.
+The supplier sets the prices. The buyer can't set or change a price on the supplier's order.
 
-On the supplier site:
+In the supplier's Turfware:
 
-1. Open the customer record that stands for the ordering site. Create one first if you need to (see [Adding a customer](../customers/adding-a-customer.md)).
+1. Open the customer record for the buyer. Create one first if you need to (see [Adding a customer](../customers/adding-a-customer.md)).
 2. Open the **Turfware Trade** tab.
 3. Under **Turf you share**, tick **Share** for each turf you will supply.
 4. Check the price columns:
@@ -51,7 +51,7 @@ On the supplier site:
     | **Default price** | The turf's own rate. |
     | Segment price | The price for this customer's segment. The column is named after the segment. |
     | **Special price** | Empty by default. Type a price here to override the segment price for one turf. |
-    | **They pay** | What the ordering site pays per m²: the special price if you typed one, else the segment price. |
+    | **They pay** | What the buyer pays per m²: the special price if you typed one, else the segment price. |
 
 5. Click **Save turf and prices**.
 
@@ -60,23 +60,23 @@ A special price typed on this tab is saved as the customer's [Special Pricing](.
 !!! warning
     If the customer already has special prices while special pricing is switched off, the tab shows **Special pricing is switched off for this customer**. Saving the tab switches it on, so those special prices start to apply. Check them before you save.
 
-Price changes reach the ordering site on their own. This includes a change to the turf's rate, the segment, or the customer's special prices, made anywhere in Turfware. If an update doesn't get through, the tab shows **The last update did not reach them**. It is tried again automatically.
+Price changes reach the buyer on their own. This includes a change to the turf's rate, the segment, or the customer's special prices, made anywhere in Turfware. If an update doesn't get through, the tab shows **The last update did not reach them**. It is tried again automatically.
 
 Volume pricing rules are not part of the agreed price.
 
-## Connect the two sites {#connect}
+## Connect the buyer and supplier {#connect}
 
-### On the supplier site: make the code {#make-code}
+### In the supplier's Turfware: make the code {#make-code}
 
 1. On the customer's **Turfware Trade** tab, save your turf and prices first.
 2. Under **Connection code**, click **Make connection code**.
-3. Click **Copy** and give the code to the ordering site, by phone or email.
+3. Click **Copy** and give the code to the buyer, by phone or email.
 
-The code includes your site's address, for example `farm.turfware.com.au/TW-7K4F-92QD`. It works once and expires after 7 days. The tab shows the expiry date.
+The code includes your Turfware address, for example `farm.turfware.com.au/TW-7K4F-92QD`. It works once and expires after 7 days. The tab shows the expiry date.
 
 The code is shown only once. If it is lost, click **Make a new code**. The old code then stops working. While a code is waiting, the tab shows **Code not used yet**.
 
-### On the ordering site: enter the code {#enter-code}
+### In the buyer's Turfware: enter the code {#enter-code}
 
 1. Go to Farm Settings → [Farms](../turfware-setup/farm-settings/farms.md).
 2. Click **Turfware Trade**.
@@ -85,7 +85,7 @@ The code is shown only once. If it is lost, click **Make a new code**. The old c
 
 Turfware opens the supplier's page so you can match the turf. In the Farms list, the **Type** column shows **Turfware Trade · Connected** and how many turf are matched, for example "4 of 4 turf matched". Your own farms show **Own farm**.
 
-On the supplier site, the customer's tab now shows **Connected**.
+In the supplier's Turfware, the customer's tab now shows **Connected**.
 
 A connected supplier is not one of your farms. It has no address, paddocks or farm group. It stays off your cut sheet, scheduling lists, farm groups and the Harvesting App.
 
@@ -94,7 +94,7 @@ A connected supplier is not one of your farms. It has no address, paddocks or fa
 Only turf you have matched can be ordered from the supplier.
 
 1. Go to Farm Settings → Farms and open the supplier.
-2. Under **Turf from** the supplier, each row shows the supplier's turf (**THEIR TURF**) and your cost per m² (**YOUR COST**, with GST shown as the supplier's site sets it).
+2. Under **Turf from** the supplier, each row shows the supplier's turf (**THEIR TURF**) and your cost per m² (**YOUR COST**, with GST shown as the supplier sets it).
 3. Under **YOUR TURF**, pick the matching turf of yours. Each of your turf can stand for one of the supplier's turf only.
 4. Click **Save matches**.
 
@@ -208,7 +208,7 @@ On a delivery, the supplier's run comes back to you. You see only your own order
 - **Logistics → Scheduling**: on any day the supplier has one of your orders on a run, a read-only column shows the supplier's name and **supplier run**, the truck, your orders and **Est. delivery** times. The 7 Days view shows a row for the supplier.
 - **Routing**: the supplier appears in the carrier list. You see its run, when it leaves, your orders and pallets, and whether the supplier has confirmed the run. The map shows markers for your stops only, with no route line.
 
-These runs can't be moved or edited on your site.
+These runs can't be moved or edited in your Turfware.
 
 On a drop-ship, your customer hears only from you. The supplier never messages your customer.
 
@@ -253,8 +253,8 @@ To change a locked line, call the supplier.
 
 Either side can disconnect, and the other side is told.
 
-- **Supplier site**: on the customer's **Turfware Trade** tab, click **Disconnect**.
-- **Ordering site**: open the supplier in Farm Settings → Farms and click **Disconnect**.
+- **Supplier**: on the customer's **Turfware Trade** tab, click **Disconnect**.
+- **Buyer**: open the supplier in Farm Settings → Farms and click **Disconnect**.
 
 After disconnecting, the supplier can't be picked on an order and no more lines are sent. Orders already placed stay as they are and keep their history. In the Farms list the supplier shows **Turfware Trade · Disconnected**.
 
