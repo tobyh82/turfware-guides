@@ -44,6 +44,13 @@ The map shows the run's pickup locations (the farms) as well as its drops. The s
 
 ## Picking up
 
+**Tick the square on the left of each order**, then tap **MARK AS PICKED UP**. The button stays grey until every order is ticked. This short video shows how:
+
+<video controls playsinline preload="metadata" width="360" poster="../../assets/da-pickup-how-to-poster.jpg">
+  <source src="../../assets/da-pickup-how-to.mp4" type="video/mp4">
+  Your browser can't play this video. <a href="../../assets/da-pickup-how-to.mp4">Download the video</a>.
+</video>
+
 A run opens on two tabs, **PICKUP** and **DELIVERY**. Pick up first.
 
 The **PICKUP** tab groups the run's turf by **pickup location**: the farm each line is cut from. Each location shows the farm name and its pallet total. Tap a location to see every order line to collect there, then tap an order to open its details. For each line you'll see:
