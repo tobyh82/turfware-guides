@@ -21,6 +21,16 @@ When a Shopify order arrives, Turfware:
 
 In other words, Shopify Pending isn't a stage every order passes through — it's simply a filtered list of Shopify orders still sitting in Pending, which are the ones with something to fix.
 
+### Pickups from Shopify
+
+A Shopify order the customer chose to collect comes in as a **Pickup**, not a delivery. Turfware treats it as a pickup when your pickup app says so, when the shipping method's name says pickup, pick up or collect, or when the order has a shipping method but no shipping address. If the shipping method names one of your [pickup locations](../turfware-setup/farm-settings/pickup-location.md), that location is filled in. The contact phone is taken from the shipping address, or else the billing address, the customer or the order. A pickup with no phone still comes in and can be saved.
+
+Every Shopify order, pickup or delivery, comes in with a harvest date, filled in the same way as on the order form (see [Dates you can pick](creating-and-managing-an-order.md#dates-you-can-pick)), so it shows on the cut sheet.
+
+### Once an order is under way
+
+Shopify keeps sending updates about an order, for example when it's edited or fulfilled there. Turfware applies the details, but once an order is under way (Harvested, On loading bay, RTD, Delivered or Picked up) or Lost, Shopify never changes its status. Only a Pending order is confirmed automatically when its totals match. A repeat of the same new-order message from Shopify doesn't change the status either.
+
 ## Why an order lands here
 
 The usual cause is a product-mapping gap: a Shopify product (variant) that isn't linked to the matching Turfware product. Because Turfware can't price an unmapped line, the order is missing information and its total won't reconcile with Shopify — so it's held here rather than pushed into harvest and delivery with bad data.

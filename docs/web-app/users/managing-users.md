@@ -25,7 +25,7 @@ Left-hand navigation → Users → User Management → open a user. **More** is 
 
 Clear Session, Login As, Deactivate and Delete don't appear on your own record.
 
-## Sending app invitations
+## Sending app invitations {#sending-app-invitations}
 
 Field-app users need an invitation to get started. Open the user, click **More** and choose **Send delivery app invitation** or **Send cutting app invitation**. A message at the top of the screen confirms it was sent.
 
@@ -35,6 +35,8 @@ Field-app users need an invitation to get started. Open the user, click **More**
 - The Delivery App signs in with the user's Mobile (Login Phone) and a one-time code, sent using the *Delivery app code* template. Make sure their Mobile (Login Phone) is right on their record.
 
 You can send an invitation again at any time — for example when someone gets a new phone.
+
+A driver's Delivery App invitation can also be sent from their carrier's record: open the carrier's **Drivers** tab and choose **Send delivery app invitation** from the driver's **Actions** menu. A carrier with its own login can send it to its own drivers the same way. See [Driver invitations](../turfware-setup/farm-settings/carrier-settings.md#driver-invitations) and [Third-party carriers](../logistics/third-party-carriers.md).
 
 ## Deactivating a user
 

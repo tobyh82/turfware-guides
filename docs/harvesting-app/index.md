@@ -25,8 +25,14 @@ The invitation is emailed to them. It has two things in it:
 
 The Harvesting App runs on iPad only, so open the email on the iPad to install it.
 
-## Signing in
+## Signing in {#signing-in}
 
-Sign in with your email address and password. If you've set a PIN, tap **Use pin instead** to sign in with your email address and PIN. Harvesting App users, administrators and super users can sign in.
+The first time you open the app, it asks you to **Login to your organisation**. Enter your organisation's 4-digit PIN (ask the office for it). This connects the app to your business's Turfware.
+
+Then sign in with your email address and password. If you've set a PIN, tap **Use pin instead** to sign in with your email address and PIN. Harvesting App users, administrators and super users can sign in.
+
+- **Forgot password?** on the sign-in screen asks for your email address. Tap **Reset Password** and Turfware emails you a link to set a new one.
+- To connect to a different business, tap the back arrow on the sign-in screen and confirm **Switch organisation**. The app asks for the new organisation's PIN.
+- When a newer version is in the App Store, the app shows *Version X Available*. Tap **Update** to install it, or **Later** to carry on.
 
 Once you're in, the ☰ menu at the top left has **Home**, **Edit Pin** (to set or change your PIN) and **Logout**.

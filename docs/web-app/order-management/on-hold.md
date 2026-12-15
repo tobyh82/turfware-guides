@@ -22,7 +22,8 @@ On hold is a flag, not a status — the order keeps whatever status it had. Whil
 
 - an orange pause icon shows at the top of the order (*Order is on hold*), so it's clear at a glance;
 - its delivery or pickup date shows blank and can't be changed;
-- it's removed from the Scheduling board — putting it on hold deletes its scheduled items.
+- it's removed from the Scheduling board — putting it on hold deletes its scheduled items;
+- a Pending order on hold doesn't offer **Send Balance Invoice** until it comes off hold.
 
 If the *On Hold Orders* notification is switched on, the customer is told by email/SMS when the order goes on hold.
 

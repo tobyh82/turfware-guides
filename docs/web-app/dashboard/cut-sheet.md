@@ -12,7 +12,7 @@ Top navigation → Cut Sheet.
 
 ## Choose your window
 
-Set the date range (top right) to the harvest days you want to see.
+Set the date range (top right) to the delivery dates you want to see. It opens on tomorrow. The page counts orders by their delivery date, not their harvest date, so an order harvested the day before its delivery shows under its delivery day.
 
 ## The Total card
 
@@ -21,9 +21,9 @@ The first card sums everything for the range:
 - **Orders** — completed / total (e.g. `3 / 5`).
 - **SQM** — square metres cut / booked (e.g. `774 / 815`).
 - **Pallets** — made up / required (e.g. `19 / 19`), shown separately for each pallet type, each with its coloured tag.
-- Meters Harvested and Meters RTD (Ready To Deliver) — progress bars showing metres harvested and metres ready to deliver against the total.
+- Meters Harvested and Meters RTD (Ready To Dispatch) — progress bars showing metres harvested and metres ready to dispatch against the total.
 
-Orders with no pallet type set, and orders on hold, are left out of every figure on this page.
+Only confirmed orders count, through to Delivered or Picked up. Pending orders, orders on hold and orders with no pallet type set are left out of every figure on this page.
 
 ## Per turf variety
 
@@ -32,4 +32,4 @@ Below the total, each turf variety (Nullarbor, SIR Walter, Sir Grange, Winter Gr
 ![Cut Sheet — live harvest progress by turf variety](../../assets/dashboard-cutsheet.png)
 
 !!! tip "Read the bars at a glance"
-    A full green bar means that variety is fully harvested and ready to deliver; a part-filled bar shows how far the harvest team had got when you last loaded the page.
+    A full green bar means that variety is fully harvested and ready to dispatch; a part-filled bar shows how far the harvest team had got when you last loaded the page.

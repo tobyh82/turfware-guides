@@ -6,7 +6,7 @@ title: Dashboards
 
 Turfware's dashboards give you an at-a-glance read on the business — accessed from the top navigation bar. Each one answers a different question.
 
-The Cut Sheet is the page you land on after logging in. Cut Sheet and Forecast are shown to Administrator, Super User and User logins; Sales is shown to Administrators only.
+The Cut Sheet is the page you land on after logging in. Planner, Cut Sheet and Forecast are shown to Administrator, Super User and User logins; Sales is shown to Administrators only. Carrier logins don't see any dashboard: they land on Routing instead.
 
 <div class="grid cards" markdown>
 

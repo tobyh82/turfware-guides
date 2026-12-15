@@ -18,7 +18,7 @@ An order moves through these statuses (each is its own list in the menu):
 2. [Quotes Accepted](quotes-accepted.md) — the customer has accepted (and often paid a deposit).
 3. [Shopify Pending](shopify-pending.md) — Shopify orders that couldn't be confirmed automatically (usually because the Turfware price didn't match the Shopify total), waiting for you to check.
 4. [Orders Pending](orders-pending.md) — created but not yet confirmed. Pending orders aren't cut or scheduled until confirmed, though they can show on the Planner and count towards capacity, depending on your Company Information settings.
-5. [Orders Confirmed](orders-confirmed.md) — confirmed and pushed into harvest, delivery and laying.
+5. [Orders Confirmed](orders-confirmed.md) — confirmed and pushed into harvest, delivery and laying. Once harvested, an order only moves forward, one step back, or to Lost (see [Status gates](creating-and-managing-an-order.md#status-gates)).
 6. [On Hold](on-hold.md) — paused and pulled out of cut sheets and delivery runs.
 7. [Lost](lost.md) — cancelled or abandoned; closed and kept for reporting.
 

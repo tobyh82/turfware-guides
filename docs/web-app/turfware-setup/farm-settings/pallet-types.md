@@ -4,7 +4,7 @@ title: "Pallet Types"
 
 # Pallet Types
 
-Pallet Types are the pallet options for an order (e.g. *Steel*, *Wood*). You choose one per order, in the Pallet type field on the order form. Its abbreviation shows as a coloured tag in the order summary on the [Cut Sheet](../../dashboard/cut-sheet.md) dashboard, and its Name prints on the cut sheet PDF and the transport report.
+Pallet Types are the pallet options for an order (e.g. *Steel*, *Wood*). You choose one per order, in the Pallet type field on the order form. Its abbreviation shows as a coloured tag in the order summary on the [Cut Sheet](../../dashboard/cut-sheet.md) dashboard. Its Name prints on the cut sheet (PDF and Excel), the transport report, the freight booking CSV and each [pallet label](../../operations/cutsheets.md#pallet-labels), as *Pallet: Steel*.
 
 ## Where to find it
 

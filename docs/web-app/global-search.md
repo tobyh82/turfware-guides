@@ -13,6 +13,8 @@ Two ways, from anywhere in the web app:
 - Click the **search icon** (the magnifying glass) in the top bar.
 - Or press **⌘ K** on a Mac, or **Ctrl + K** on Windows.
 
+Global Search is for Administrator, Super User and User logins. Carrier logins don't have it: the search icon isn't in their top bar, and the shortcut returns nothing.
+
 ![The search icon in the top bar opens Global Search](../assets/om-global-search.png)
 
 ## How to use it

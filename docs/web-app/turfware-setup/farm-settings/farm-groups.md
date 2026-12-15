@@ -25,6 +25,16 @@ Once the cutoff time passes on the day before delivery (Brisbane time), an order
 
 ![Farm Group — farms, carriers and cutoff time](../../../assets/fs-farm-groups.png)
 
+### Capacity per farm group {#capacity-per-farm-group}
+
+By default the order form checks a delivery day against every carrier's pallet spaces together. If you set **Count capacity** to **Per farm group** in [Company Information → Order Workflow](../farm-setup/company-information.md#order-workflow), each farm group becomes its own capacity pool instead:
+
+- A group's pool is the pallet spaces of its active carriers. It's checked against the order lines whose farm is in that group. One group can be full while another still has room.
+- Turf with no farm, or from a farm that isn't in a group, counts against the carriers with no group (shown as *Ungrouped* in the message on the order form). So does turf from a group that has no active carrier.
+- If no carrier is left without a group, nothing checks those lines.
+
+So with **Per farm group**, put every farm in a group, and give every turf a [default farm](turf-varieties.md#default-farm) so new order lines always have a farm.
+
 ## Archiving
 
 Retire a farm group you no longer use by Archiving it (the Archive button is inside the group's pop-up window) — it's hidden from the list and from Planner grouping, but kept (not deleted). Flip Show Archived on the list to see archived groups, and Unarchive to bring one back.

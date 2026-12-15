@@ -29,6 +29,8 @@ The two are separate. An order can be Delivered and still Unpaid, or Paid before
 
 Harvested, On loading bay and RTD follow the lines: the order changes to one of these when every line on it reaches that status in the [Harvesting App](../harvesting-app/using-the-harvesting-app.md).
 
+Once an order is harvested, its status only moves forward, one step back, or to Lost. Moving it further back is for administrators only. A payment never moves an order back either. See [Status gates](../web-app/order-management/creating-and-managing-an-order.md#status-gates).
+
 In-store sales show *In Store* in a list's Order Status column instead of their status name.
 
 !!! note "On Hold is a flag, not a status"
@@ -38,10 +40,10 @@ In-store sales show *In Store* in a list's Order Status column instead of their 
 
 | Status | What it means |
 |---|---|
-| **Unpaid** | Payment is owed and hasn't been received. An order confirmed for a customer without account payment terms starts here, and an order goes back to Unpaid when a new invoice is raised on it. |
-| **Terms** | The order was confirmed for a customer who has account payment terms, so payment is due on their terms rather than up front. |
-| **Partial** | A deposit order where some, but not all, of its invoices are paid — for example, the deposit is paid and the balance is still owing. |
-| **Paid** | All the order's invoices are paid, or a payment has been recorded against it in the office. |
+| **Unpaid** | Nothing has been paid yet on the order's invoices. An order confirmed for a customer without account payment terms starts here. A Paid order goes back to Unpaid if its invoice is reopened in Sawfish with nothing paid on it. |
+| **Terms** | The order was confirmed for a customer who has account payment terms, so payment is due on their terms rather than up front. A part payment or a balance invoice doesn't change it. |
+| **Partial** | Some money has been paid but some is still owing: a part payment on an invoice, a paid deposit with the balance still to come, or a paid invoice with a balance invoice still owing. Shows as *PARTIAL* (*PARTIAL - MANUAL* when the payment was recorded in Turfware). See [Part payments](../payments-accounting/recording-payments.md#part-payments). |
+| **Paid** | Nothing is owing on any of the order's invoices. Shows as *PAID - MANUAL* when the payment was recorded in Turfware. |
 | **PAID-SHOPIFY** | The customer paid through your Shopify store's checkout. |
 
 The **Payment Status** column shows on the Quotes Accepted, On Hold and Lost lists, and on the [Pickup](../web-app/logistics/pickup.md), [Preparation](../web-app/operations/preparation.md) and [Installation](../web-app/operations/installation.md) lists. Orders Pending, Shopify Pending and Orders Confirmed show an **Invoice Status** column instead, which follows the order's invoice (for example *Paid - Shopify* or *Paid - Manual*).

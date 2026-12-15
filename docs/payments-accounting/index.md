@@ -21,7 +21,7 @@ Turfware doesn't keep your books — it works alongside two other systems. Under
 
 - [How the sync works](how-the-sync-works.md) — the direction and timing of every sync.
 - [What goes on the invoice](what-goes-on-the-invoice.md) — which order field ends up on which invoice line, and the codes each line posts to.
-- [Recording payments](recording-payments.md) — Sawfish payment methods, and manual (off-rails) payments.
-- [Changing a paid order](changing-a-paid-order.md) — amending or increasing an order after it's invoiced or paid.
+- [Recording payments](recording-payments.md) — Sawfish payment methods, and manual (off-rails) payments in full or in part.
+- [Changing a paid order](changing-a-paid-order.md) — updating the invoice, sending a balance invoice, or a credit note.
 - [Refunds & credits](refunds-and-credits.md) — the recommended refund process.
 - [Cancelling & voiding](cancelling-and-voiding.md) — voiding an invoice and closing an order that isn't going ahead.

@@ -18,6 +18,12 @@ The list holds every order from Confirmed onwards — Confirmed, Harvested, RTD,
 
 Confirming an order raises its Sawfish invoice automatically (as a Draft) if it doesn't have one yet, and locks the order so key details can't be changed by accident — see [Creating & Managing an Order](creating-and-managing-an-order.md#moving-the-order-through-the-workflow).
 
+## Once it's harvested
+
+From Harvested on, an order moves forward or to Lost. Anyone who can change the status can move it back one step (say Delivered → RTD). Anything further back is for Administrators only. See [Status gates once harvested](creating-and-managing-an-order.md#status-gates).
+
+On loading bay isn't offered in the Status list: the Harvesting App sets it.
+
 Once an order is confirmed, the operational workflow starts and the order becomes visible across all the connected apps:
 
 - the Admin web app (planner, cut sheets, delivery runs),

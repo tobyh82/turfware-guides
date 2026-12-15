@@ -9,6 +9,8 @@ An order marked Lost is one that's no longer going ahead — cancelled, abandone
 !!! note "If the order was already invoiced"
     Marking an order Lost closes the order, but it does **not** void its invoice. If an invoice was raised, void it too — see [Cancelling an order & voiding an invoice](../../payments-accounting/cancelling-and-voiding.md).
 
+    A Lost order is never billed again. **Send Balance Invoice** and the balance and credit-note banners don't appear on it, even if the order is worth more than its invoices. To bill it, change its status back first.
+
 ## Where to find it
 
 Left-hand navigation → Order Management → Lost.

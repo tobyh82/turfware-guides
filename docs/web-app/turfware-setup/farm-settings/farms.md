@@ -31,3 +31,7 @@ A farm's turf is recorded by paddock. The Paddocks section appears once the farm
 - **Status** — Active, Fallow or Harvested.
 
 Edit or delete a paddock from its row. To remove a farm, use the Delete button on its page (farms aren't archived). Paddocks feed the farm's totals and give you a variety-by-variety view of what's growing and when it's available.
+
+## Connected suppliers {#connected-suppliers}
+
+With [Turfware Trade](../../turfware-trade/index.md) switched on, the Farms list also shows the farms of your wholesale suppliers, and a **Turfware Trade** button for entering a supplier's connection code. See [Connect the two sites](../../turfware-trade/index.md#connect).

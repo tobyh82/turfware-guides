@@ -28,3 +28,5 @@ With it on, add pricing in three sections — each shows the Custom Price agains
 ![Pricing tab — special turf, turf care and freight pricing](../../assets/customer-pricing.png)
 
 Each price is saved when you click Save in its Add window — there's no separate Save for the page. From then on, this customer's orders use these rates instead of the standard ones.
+
+If you supply a partner through [Turfware Trade](../turfware-trade/index.md#agreed-prices), a special price you type on the customer's **Turfware Trade** tab is saved here as Special Turf Pricing.

@@ -52,7 +52,7 @@ Every message the system can send, grouped by area — Orders, Quotes, Operation
 |---|---|---|---|
 | **Order confirmation carrier** | Email + SMS | Carrier | Someone clicks **Confirm Orders** on the scheduling board — tells the delivery company |
 | **Remove Order Carrier** | Email | Carrier | An admin removes an order from their schedule |
-| **Depot Handover** | Email | The depot | Someone clicks **Send Confirmation** in [Routing](../logistics/scheduling/how-to-use-the-routing-feature.md) on a truck carrying a leg that ends at a depot — tells the depot what's coming. The customer only hears about the leg that reaches them |
+| **Depot Handover** | Email | The depot | Someone sends the truck's notice in [Routing](../logistics/scheduling/how-to-use-the-routing-feature.md) on a truck carrying a leg that ends at a depot — tells the depot what's coming. On a truck where every drop is a depot, the menu item reads **Send depot notice**; on a mixed truck, **Send Confirmation** tells each depot and each customer. The customer only hears about the leg that reaches them |
 
 ### Users
 
@@ -60,7 +60,7 @@ Every message the system can send, grouped by area — Orders, Quotes, Operation
 |---|---|---|---|
 | **Customer portal invitation** | Email | The invited user | An admin invites them to the Customer Portal |
 | **Cutting app invitation** | Email + SMS | The staff member | An admin clicks **More → Send cutting app invitation** on a Harvesting App user's record — see [Managing users](../users/managing-users.md#sending-app-invitations) |
-| **Delivery app invitation** | Email + SMS | The staff member | An admin clicks **More → Send delivery app invitation** on a Delivery App user's record |
+| **Delivery app invitation** | Email + SMS | The driver | An admin clicks **More → Send delivery app invitation** on a Delivery App user's record. A carrier sends its own drivers theirs from the driver's row on its carrier record (see [Carrier guide](../logistics/carrier-guide.md)) |
 | **Delivery app code** | Email + SMS | The staff member | A user asks for a sign-in code in the Delivery App — carries their one-time code |
 
 ### Accounts
@@ -68,6 +68,9 @@ Every message the system can send, grouped by area — Orders, Quotes, Operation
 | Notification | Channel | Goes to | When |
 |---|---|---|---|
 | **Invoices** | — | — | Never sends — Sawfish sends your invoices (see [Sawfish Configuration](../turfware-setup/farm-setup/sawfish-configuration.md#how-sawfish-sends-invoices)). It exists so a customer's business contacts can be ticked to receive Sawfish invoice emails in their communication preferences (see [Business contacts](../customers/customer-summary.md#business-contacts-who-at-the-customer-gets-what)) |
+
+!!! note "Testing a template"
+    Set a template to **Testing** and it goes only to the test email and phone in Company Information, never to the customer. That includes **Send Quote** and **Send Confirmation**, which show a **Testing mode** banner before you send. See [Testing mode](editing-a-notification.md#testing-mode).
 
 !!! tip "Turn one off without deleting it"
     Set a template's status to Inactive to stop it sending while keeping its content — see [Editing a notification](editing-a-notification.md).

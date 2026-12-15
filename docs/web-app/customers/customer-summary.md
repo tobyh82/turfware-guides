@@ -8,11 +8,14 @@ Open a customer by clicking their row on the Customers page. The Summary tab is 
 
 ![Customer summary — details including Market Channel, the Sawfish Client link, business contacts and notes](../../assets/customer-summary.png)
 
-## Customer details
+## Customer details {#customer-details}
 
 The summary shows the customer's address (mapped), billing address, site contact name and number, email, phone, LinkedIn, Facebook and Instagram links, Segment, Market Channel, Organisation Type, Account Status, Sale Terms, Sales Rep and Credit Limit.
 
 To change most of them, click ✏ Edit Customer Info (top right), update the fields, and save. **Account Status, Sale Terms and Credit Limit** are the exceptions: they're read from the customer's Sawfish client and can't be edited in Turfware. Change them in Sawfish.
+
+!!! note "Sawfish sets terms and credit limits"
+    Sawfish is the only place a customer's sales terms and credit limit are set. Saving a customer in Turfware never changes them. A change you make in Sawfish shows in Turfware within a minute or two. Invoice due dates follow these terms (see [What goes on the invoice](../../payments-accounting/what-goes-on-the-invoice.md#due-dates)).
 
 ## Business contacts — who at the customer gets what
 

@@ -27,11 +27,17 @@ Turfware can automatically send invoices for confirmed orders around their deliv
 2. Set the timing — whether the invoice sends Before or After the delivery date, the number of days, and the time of day the automation runs.
 3. Click Save changes.
 
-Invoices for confirmed orders with a matching delivery date are then sent automatically at the set time.
+Once a day, at the set time, Turfware looks at the confirmed orders with a matching delivery date and emails each one the invoice it still owes:
+
+- **An order with no invoice yet** gets one, and it's sent. If the order only has a deposit invoice, the new invoice takes off what the deposit billed.
+- **An order with an unpaid invoice** gets its latest unpaid invoice emailed, even if it was emailed before. If nothing has been paid on it yet, it's updated to match the order first.
+- **Paid and voided invoices** are never sent again. If every invoice on the order is paid, nothing is sent. If the order has gone up since, raise the difference yourself with Send Balance Invoice (see [Changing a paid order](../../../payments-accounting/changing-a-paid-order.md#balance-invoice)).
+
+Some more things to know:
 
 - **Send today's invoices** — set the number of days to 0 to send invoices for today's deliveries.
 - **Pre-requisites** — make sure your Sawfish item and account codes are set on your turf, products and services first, so invoices can generate.
-- **No duplicates** — invoices already sent won't be resent.
+- **Customer email** — a customer with no email on their Sawfish contact isn't sent the invoice. Send it from Sawfish instead.
 
 ## List View Default Date
 
@@ -45,24 +51,47 @@ For example, starts −1 and ends +1 opens your lists showing yesterday through 
 ## Farm Details
 
 - Home Farm Address — tick Same as business address to reuse it.
-- **Cutting style has moved.** Unit (roll or slab), units per m², SQM per pallet and weight are now set on each turf item — see [Turf](../farm-settings/turf-varieties.md#4-cutting). The old company-wide value is kept only as a fallback for varieties that haven't been given their own.
+- Cutting style — unit (roll or slab), units per m², SQM per pallet and weight are set on each turf item: see [Turf](../farm-settings/turf-varieties.md#4-cutting). The company-wide value is kept only as a fallback for varieties that haven't been given their own.
 - **Automatic Pallet Codeing** (spelt that way in the app) — Activate to auto-assign pallet codes, and choose the Pallet Code System: Numeric *1, 2, 3, 4* (the default) or Alphabetical *A, B, C*.
 
-## Order Workflow
+## Order Workflow {#order-workflow}
 
 - **Pre-fill harvest date** — *Same as delivery date* or *Day prior to delivery date*. When a delivery date is set on an order, the harvest date fills in to match this rule, with a note under it saying which. It's a normal field — anyone can change it — but a harvest date typed by hand is only kept until the delivery date changes: every change of delivery date fills the harvest date to this rule again, replacing the hand-typed one. If *Day prior* would land in the past, it fills as today for staff who can't set past dates. Changing this setting affects new pre-fills only, not existing orders.
-- **Blocking orders: what counts against capacity** — decides when a delivery day is treated as full. Pallet spaces per day come from each carrier and truck in Carrier Settings, as the Planner shows them.
-    - *Confirmed orders only* — a pending order takes no space, so anyone can save one on a full day. The block lands when the order is confirmed: only an Admin or Super User can confirm it onto a full day, the same as the farm cut-off.
-    - *Pending and confirmed orders* — a pending order takes a space the moment it's saved, so full days are closed at the point of picking the date: struck through in the calendar and can't be chosen. An Admin or Super User can still book them, and the override is logged against the order as *Admin override: capacity*.
 
-    See [Full delivery days](../../order-management/creating-and-managing-an-order.md#full-delivery-days) for what the order screen shows.
+### Delivery capacity {#delivery-capacity}
+
+Four settings decide when a delivery day is full on the order form. Pallet spaces per day come from each carrier and truck in [Carrier Settings](../farm-settings/carrier-settings.md), [Truck Overrides](../farm-settings/carrier-settings.md#truck-overrides) included, as the [Planner](../../dashboard/planner.md) shows them. Only deliveries, and pickups that need freight, take truck space. A day with no pallet spaces set up is never full, but a day that truck overrides brought down to 0 is.
+
+- **Blocking orders: what counts against capacity**
+    - *Confirmed orders only* — a pending order takes no space, so anyone can save one on a full day. The block lands when the order is confirmed: only an Admin or Super User can confirm it onto a full day, the same as the farm cut-off, and no one can if **Nobody books over capacity** is on.
+    - *Pending and confirmed orders* — a pending order takes a space the moment it's saved, so full days are closed at the point of picking the date: struck through in the calendar and can't be chosen. An Admin or Super User can still book them, unless **Nobody books over capacity** is on. The override is logged against the order as *Admin override: capacity*.
+- **Count capacity**
+    - *For the whole day (all carriers)* — every carrier's spaces against every order, as the Planner's *All farm groups* shows them. This is the default.
+    - *Per farm group* — each farm group's carriers are a separate pool, checked against the order lines whose turf comes from that group's farms. One group can be full while another has room. Turf with no farm, or from a farm with no group, counts against carriers with no group. See [Capacity per farm group](../farm-settings/farm-groups.md#capacity-per-farm-group).
+- **Block bookings when drops are full** — off by default. Off: only pallet spaces block a booking, and drops are enforced later on the Routing board. On: a day is also full on the order form when its drops are used up. Each order counts as one drop. The same people can override it.
+- **Nobody books over capacity** — off by default. Off: administrators and super users can book a full day, and it's logged. On: no one can, administrators and super users included. The order form shows the next day with room, and you pick another date.
+
+A payment recorded on a pending order is always taken, but it doesn't confirm the order onto a full day or past its farm group's cut-off. The order stays Pending, a *Payment taken* message says why, and a manager confirms it later. See [Recording payments](../../../payments-accounting/recording-payments.md).
+
+See [Full delivery days](../../order-management/creating-and-managing-an-order.md#full-delivery-days) for what the order screen shows.
+
+![Order Workflow — Count capacity, Block bookings when drops are full, Nobody books over capacity, Show per-pallet split on cutsheets and labels, and Require Payment Before Confirmation](../../../assets/ss-company-order-workflow.png)
+
+### Show per-pallet split on cutsheets and labels {#pallet-split}
+
+On by default.
+
+- **On** — the cut sheet shows m² and rolls or slabs per pallet, and each pallet label shows *This pallet: 55 slabs · 27.5 m²*.
+- **Off** — the farm decides the split on the day. The cut sheet keeps the totals, pallets and Est. kg, and each label shows the order total.
+
+See [Pallet labels](../../operations/cutsheets.md#pallet-labels).
 
 ### Require Payment Before Confirmation
 
 Controls whether an order can be confirmed before it's paid — an important control for protecting the farm from harvesting turf for orders that won't be paid.
 
-- **Require Payment Before Confirmation** — Activate to hard-stop an order moving Pending → Confirmed unless payment criteria are met. An order may be confirmed when *any* of these is true: it's marked Paid; a payment is recorded via Receive Payment (Manual); or the customer has active Account Terms *and* the order is within their credit limit (total outstanding invoices &lt; credit limit).
-- **Administrator Override** — only an Administrator can force-confirm an unpaid order; this triggers an *"Order Not Paid"* popup and is recorded in the order [Timeline](../../order-management/creating-and-managing-an-order.md#the-timeline-tab).
+- **Require Payment Before Confirmation** — Activate to hard-stop an order moving Pending → Confirmed unless payment criteria are met. An order may be confirmed when *any* of these is true: it's marked Paid; a payment is recorded via Receive Payment (Manual); or the customer has active Account Terms *and* the order is within their credit limit (total outstanding invoices &lt; credit limit). Account terms and credit limits come from the customer's record in Sawfish: set them there, not in Turfware.
+- **Administrator Override** — only an Administrator can force-confirm an unpaid order; this triggers an *"Order Not Paid"* popup, and the override is logged against the order with the administrator's name.
 
 ## Pricing Settings
 

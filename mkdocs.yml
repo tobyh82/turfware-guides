@@ -109,6 +109,9 @@ nav:
       - "How to use the scheduler": web-app/logistics/scheduling/how-to-use-the-scheduler.md
       - "Third-party carriers": web-app/logistics/third-party-carriers.md
       - "Guide for carriers": web-app/logistics/carrier-guide.md
+    - "Turfware Trade":
+      - web-app/turfware-trade/index.md
+      - "Supplying through Turfware Trade": web-app/turfware-trade/supplier-side.md
     - "Payments & Accounting":
       - payments-accounting/index.md
       - "How the sync works": payments-accounting/how-the-sync-works.md

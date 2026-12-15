@@ -14,7 +14,7 @@ The list shows Quote No., Customer, Delivery Address, Size m2, Pallets, Created 
 
 ## Create a quote
 
-Click the green Create Quote button (top left). Build it exactly like an order — customer, turf, products, delivery — see [Creating & Managing an Order](creating-and-managing-an-order.md).
+Click the green Create Quote button (top left). Build it exactly like an order — customer, turf, products, delivery — see [Creating & Managing an Order](creating-and-managing-an-order.md). You can put the same turf, product or service on more than one line, as on an order (see [The same item on several lines](creating-and-managing-an-order.md#same-item-several-lines)).
 
 ![Quotes list with the Create Quote button](../../assets/om-quotes-list.png)
 
@@ -25,7 +25,7 @@ Click the green Create Quote button (top left). Build it exactly like an order �
 
 Open the quote and click Send Quote. You can review or edit the email subject, content and recipient, add attachments (up to 3 files — PDF, JPG or PNG, 5MB each), and set a deposit percentage. Untick **Deposit Required** if the customer doesn't need to pay a deposit.
 
-Only Administrators and super users can send a quote — anyone else gets an error. The Deposit Payment Sawfish Account Code must also be set in Company Information (see step 1 under [Deposit + final invoice](#deposit-final-invoice-splitting-the-invoice)), even if you're not taking a deposit.
+Only Administrators and super users can send a quote — anyone else gets an error. The Deposit Payment Sawfish Account Code must also be set in Company Information (see step 1 under [Deposit + balance invoice](#deposit-final-invoice-splitting-the-invoice)), even if you're not taking a deposit.
 
 ![Send Quote — with the Preview button](../../assets/om-quote-send.png)
 
@@ -34,6 +34,9 @@ Click Preview to check the quote email before it goes — the preview is like-fo
 ![Quote preview — the like-for-like email the customer receives, itemised with GST](../../assets/om-quote-preview.png)
 
 Click Send, then confirm the recipient's email address before the quote goes out. **Save Template & Send** does the same and also saves your wording as the template for next time.
+
+!!! note "Customer Quote template set to Testing"
+    If the Customer Quote template is set to [Testing](../notifications/editing-a-notification.md#testing-mode), a yellow **Testing mode** banner at the top of Send Quote names your test email. The quote goes only to that address, not to the customer, and isn't marked as sent. If no test email is set in Company Information, nothing is sent and the popup says so.
 
 **Choose the layout.** The **Template** picker on the Send Quote dialog lists your Sawfish invoice templates, grouped by how they lay out line items:
 
@@ -49,7 +52,7 @@ When the customer says yes, an Administrator or super user opens the quote, chan
 
 Once an order has been invoiced, scheduled or cut, it can't be changed back to a Quote.
 
-## Deposit + final invoice (splitting the invoice)
+## Deposit + balance invoice (splitting the invoice) {#deposit-final-invoice-splitting-the-invoice}
 
 For a job where you take a deposit up front and the balance later:
 
@@ -57,5 +60,5 @@ For a job where you take a deposit up front and the balance later:
 2. **Create and send the quote** — on Send Quote, enter the deposit percentage the customer needs to pay, then Send.
 3. **Customer accepts and pays the deposit** — they click **ACCEPT QUOTE & PAY DEPOSIT** in the quote email (the button reads **ACCEPT QUOTE** when no deposit is required). Turfware raises the deposit invoice and takes them straight to the payment page, and the quote moves to [Quotes Accepted](quotes-accepted.md). No new order is created — it's the same record, and staff move it on to Pending or Confirmed when ready.
 
-    Prefer to raise the deposit yourself? Choose **Send Deposit Invoice** from the quote's ⋯ menu (it's the only item there on a quote) — see [Send deposit invoice](creating-and-managing-an-order.md#send-deposit-invoice). It also works on a Quote Accepted or Pending order that has no invoice yet. If you've already raised it, the customer's accept button takes them to pay that invoice, so approve it rather than leaving it as a draft.
-4. **Send the final invoice** — once the order is confirmed, open it and choose **Send Final Invoice** from the ⋯ menu. The customer receives the final invoice with the deposit already deducted.
+    Prefer to raise the deposit yourself? Choose **Send Deposit Invoice** from the quote's ⋯ menu (it's the only item there on a quote) — see [Send deposit invoice](creating-and-managing-an-order.md#deposit-invoice). It also works on a Quote Accepted or Pending order that has no invoice yet. If you've already raised it, the customer's accept button takes them to pay that invoice, so approve it rather than leaving it as a draft.
+4. **Send the balance invoice** — once the order is confirmed (or while it's Pending, if it isn't on hold), open it, choose **Send Balance Invoice** from the ⋯ menu and click **Send**. The customer is emailed the invoice for the balance, with the deposit already deducted. See [Send balance invoice](creating-and-managing-an-order.md#send-balance-invoice).

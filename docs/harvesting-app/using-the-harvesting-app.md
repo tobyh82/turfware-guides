@@ -33,7 +33,7 @@ The **Daily Orders** dashboard shows the day's cutting at a glance, broken down 
 
 Tap the green **View Cut Sheet** button at the top right to open the day's cut sheet — every order line for the day, with its truck, customer, farm, variety and SQM. (This also clears any variety filter you set on the dashboard.)
 
-The iPad cut sheet lists orders by their **delivery date**. The columns are **TRUCK**, **CUSTOMER**, **FARM**, **TYPE**, **SQM**, **PALLETS**, **FREIGHT**, **DROP** (harvesters only) and **NOTES**. Tap a column heading to sort by it, and tap the notes icon on a row to read the order's cut-sheet notes.
+The iPad cut sheet lists the order lines to be harvested on the date shown, by each order's **harvest date**. The dashboard counts the same lines. Only the **5 Day Forecast** goes by delivery date. The columns are **TRUCK**, **CUSTOMER**, **FARM**, **TYPE**, **SQM**, **PALLETS**, **FREIGHT**, **DROP** (harvesters only) and **NOTES**. Tap a column heading to sort by it, and tap the notes icon on a row to read the order's cut-sheet notes.
 
 ![The cut sheet — every order to be cut, by truck, customer, farm and variety](../assets/ha-cut-sheet.png)
 
@@ -43,7 +43,7 @@ Tap an order to expand it. The expanded row shows a **status bar** across the bo
 
 You complete an order by moving it along its status: **Pending → In-Progress → Harvested → On Loading Bay → Ready To Dispatch**. Expand the order and tap the status you want to set. Each role can only set the statuses for its part of the job — tapping one that isn't yours shows a *not authorized* message.
 
-The truck icon on each row is coloured by status: amber for In-Progress, blue for On Loading Bay, and green for Harvested or Ready To Dispatch. When every line on an order reaches the same status (Harvested, On Loading Bay or Ready To Dispatch), the order's own status in the web app changes to match.
+The truck icon on each row is coloured by status: amber for In-Progress, blue for On Loading Bay, and green for Harvested or Ready To Dispatch. When every line on an order reaches the same status (Harvested, On Loading Bay or Ready To Dispatch), the order's own status in the web app changes to match. An order that's already Delivered or Picked up stays that way: changing its lines in the app doesn't move it back.
 
 ![The status bar on an expanded order — tap a status to move the order along](../assets/ha-status.png)
 

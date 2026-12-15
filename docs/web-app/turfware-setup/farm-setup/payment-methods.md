@@ -4,7 +4,7 @@ title: "Payment Methods"
 
 # Payment Methods
 
-Payment Methods are the ways you accept payment — for example *Cash, Shopify POS*, or a bank *merchant account* (e.g. *NAB Merchant*). They appear when you record a payment against an order (Received Payment).
+Payment Methods are the ways you accept payment — for example *Cash, Shopify POS*, or a bank *merchant account* (e.g. *NAB Merchant*). They appear in the **Payment Method** list when you record a payment: **Received Payment** on the order, and **Record payment** on an invoice in the order's Invoicing tab.
 
 ## Where to find it
 
@@ -14,7 +14,7 @@ Left-hand navigation → System Settings → Payment Methods. Click Create Payme
 
 - **Name** — the payment method name.
 
-The method is then selectable when [recording a payment on an order](../../order-management/creating-and-managing-an-order.md#moving-the-order-through-the-workflow).
+The method is then selectable when [recording a payment](../../../payments-accounting/recording-payments.md#manual-off-rails-payments), in full or in part.
 
 To remove a method, open it and click Delete.
 

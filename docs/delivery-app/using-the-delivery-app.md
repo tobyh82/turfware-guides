@@ -15,7 +15,20 @@ When a driver logs in, they land on the front screen for the day.
 - Tap the green arrow on a run to open it and work through its **Pickup** and **Delivery** stops.
 - The bottom tabs switch between **Open** (all of the day's runs, each with how much of it is complete), **Complete** (finished orders) and **Settings**.
 
-Runs and drops are listed in the run order the office sets for each driver in [Routing](../web-app/logistics/scheduling/how-to-use-the-routing-feature.md).
+## Run order {#run-order}
+
+Your runs are listed in the order you work them that day. The office sets this order for each driver on the [Routing](../web-app/logistics/scheduling/how-to-use-the-routing-feature.md#run-order) board.
+
+- Runs are numbered **Run 1**, **Run 2** and so on, in your own order for the day. The number isn't the truck's run number, so if you drive two trucks, your first run is Run 1 whichever truck it's on.
+- A run the office hasn't put in order yet shows as **Unsequenced**, after all the numbered runs.
+- **Show route** labels the map with the run's place in your day, for example *Run 2 of 3*.
+- An order that's split across two of your runs is listed once, under the earlier run.
+- Within a run, drops are listed in the order they sit on the truck in Routing.
+
+If the office changes the order during the day, pull down on the list to refresh it.
+
+!!! note "Multi-leg deliveries"
+    On a delivery that goes through a depot, you only see your own leg. If you take the load to the depot, your stop is the depot, not the customer. If you collect from the depot, your pickup location is the depot. See [Depot drops](delivering-an-order.md#depot-drops).
 
 ## Changing the date
 
@@ -40,14 +53,22 @@ The **PICKUP** tab groups the run's turf by **pickup location**: the farm each l
 
 Lines that are Ready To Dispatch are highlighted. Tick each line as it goes on the truck, then tap **MARK AS PICKED UP**. The button stays greyed out until every line at that location is ticked.
 
+### Collecting from a depot {#collecting-from-a-depot}
+
+On a delivery that goes through a depot, the second leg starts at the depot. The depot is listed on the **PICKUP** tab like a farm, with its name and address.
+
+You can't collect the load until the driver on the leg before yours has marked it dropped at the depot. Until then the depot shows *Waiting for the previous leg to drop this load at the depot.* and **MARK AS PICKED UP** stays greyed out. If you try anyway, the app tells you the previous leg hasn't been dropped at the depot yet.
+
 Once an order is picked up, it moves to the **DELIVERY** tab, ready to deliver. See [Delivering an order](delivering-an-order.md).
 
 !!! note "Work your runs in order"
     If you have more than one run, finish the earlier run first. Opening a later run shows *Complete Run X before proceeding to Run Y*, and you can't pick it up until the earlier run is done.
 
-## Automatic customer emails
+## Automatic customer emails {#automatic-customer-emails}
 
 Once an order is confirmed as delivered, up to two messages go out automatically:
 
 - To the **customer** — the delivery verification photo, their signature (if they were present to sign), and a request for feedback.
 - To the **next customer** on the run — an estimated time of arrival (ETA), worked out from the drive time between the drop just completed and the next one. This only goes out if the *Order delivery ETA* notification is switched on, and only to an order that has already been picked up. The customer gets it by email and the site contact by SMS.
+
+Only a drop at the customer sends these. A [depot drop](delivering-an-order.md#depot-drops) sends the customer nothing, and no ETA goes to a depot. When a depot drop comes before a customer drop, the customer's ETA goes out after the depot drop, worked out from the depot.

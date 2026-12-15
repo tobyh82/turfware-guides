@@ -25,4 +25,4 @@ Each table lists the coming days across the top (day and date), starting today a
 
 ## Outstanding payments
 
-The same screen (headed Payments / Forecast) also carries an Outstanding Payments table for chasing money owed. Each row shows the order number, customer name, delivery date, due date, invoice amount and payment status. An order is listed when it's Unpaid, or when it's on Terms and its invoice is due today. Use the green export icon to download the list as a CSV (`outstanding_orders_<timestamp>.csv`).
+The same screen (headed Payments / Forecast) also carries an Outstanding Payments table for chasing money owed. Each row shows the order number, customer name, delivery date, due date, invoice amount and payment status. An order is listed when it's Unpaid or Partial (part paid, with money still owing), or when it's on Terms and one of its invoices is due today. Each order is listed once, however many invoices it has. Use the green export icon to download the list as a CSV (`outstanding_orders_<timestamp>.csv`).

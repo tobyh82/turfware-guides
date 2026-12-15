@@ -55,9 +55,11 @@ Sawfish only sends **approved** invoices. A draft is never sent — from Turfwar
 
 ### How approval happens from Turfware
 
-- **Generate invoice** on an order gives you three choices: **Draft**, **Approve only**, or **Approve & send**. Draft is safe — nothing goes out. Approve only makes it *Pending*, so Sawfish emails it within the hour. Approve & send emails it straight away.
+- **Generate invoice** on an order gives you three choices: **Draft Invoice**, **Approve Only**, or **Approve and Send**. Draft is safe — nothing goes out. Approve Only makes it *Pending*, so Sawfish emails it within the hour. Approve and Send emails it straight away. **Send Deposit Invoice** offers the same three choices.
+- **Send Balance Invoice** on an order raises the balance invoice, approves it and emails it straight away. There's no draft step (see [Changing a paid order](../../../payments-accounting/changing-a-paid-order.md#balance-invoice)).
+- **Update and Send**, when Turfware asks you to update an invoice that no longer matches its order, emails the new version straight away. **Update Invoice** updates it without emailing it again.
 - **Approve** and **Send** on an existing invoice do the same two things respectively. Editing an invoice doesn't change whether it's approved.
-- **Sending Invoice Automation** (see [Company Information](company-information.md#sending-invoice-automation)) sends the invoice for every confirmed order on its scheduled day (the set number of days before or after delivery) — **including one you left as a draft**, and without anyone approving it. If you use the automation, don't rely on "draft" to hold an invoice back on a confirmed order.
+- **Sending Invoice Automation** (see [Company Information](company-information.md#sending-invoice-automation)) sends the invoice for every confirmed order on its scheduled day (the set number of days before or after delivery) — **including one you left as a draft**, and without anyone approving it. It sends the order's latest unpaid invoice, updated to match the order first, even if you emailed it before. A paid or voided invoice is never sent again. An order with only a deposit invoice gets its final invoice, less the deposit. It never raises a balance invoice. If you use the automation, don't rely on "draft" to hold an invoice back on a confirmed order.
 
 ### Turning off emails and SMS for a customer
 
@@ -80,6 +82,7 @@ If the toggles are greyed out, email or SMS is switched off for your whole busin
 | I want to… | Do this |
 |---|---|
 | Send an invoice to a customer | Approve it in Turfware or Xero. Sawfish sends it within the hour. |
+| Bill the extra on a paid order that has grown | **Send Balance Invoice** on the order. It's approved and emailed straight away. |
 | Prepare an invoice without sending it | Leave it as a draft — and make sure Sending Invoice Automation won't pick the order up on its scheduled day. |
 | Hold a customer's invoices until later | Leave them as drafts, or switch off their Email and SMS notifications in Sawfish. |
 | Stop all Sawfish messages to one customer | Clients → the customer → Client Details → Communication Settings → switch off Email and SMS notifications. |

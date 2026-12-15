@@ -11,10 +11,10 @@ When Turfware raises an invoice for an order, it builds the invoice line by line
 | On the invoice | Comes from |
 | --- | --- |
 | Template | The Sawfish invoice template chosen on [Generate invoice](../web-app/order-management/creating-and-managing-an-order.md#generate-invoice) or when the quote was sent; otherwise your organisation default |
-| Invoice number | The order number plus 50,000 — order 1234 is invoice 51234. A deposit invoice adds *-D* (51234-D). If an invoice already linked to the order holds that number (for example a deposit raised directly in Sawfish or your accounting system), the new invoice adds a dash and the number of invoices already on the order, for example 51234-1 |
+| Invoice number | The order number plus 50,000 — order 1234 is invoice 51234. A deposit invoice adds *-D* (51234-D). Any later invoice on the same order, such as a [balance invoice](changing-a-paid-order.md#balance-invoice), adds *-2*, then *-3*, and so on (51234-2). Voided invoices still count, so a number is never used twice. The same happens if an invoice linked to the order already holds the plain number (for example one raised directly in Sawfish or your accounting system) |
 | Reference | The customer's PO number if one was entered on the order, otherwise the order number |
 | Invoice date | The day the invoice is raised, unless a custom issue date is chosen |
-| Due date | The customer's payment terms, unless a custom due date is chosen |
+| Due date | The customer's sales terms, read from their Sawfish client (see [Due dates](#due-dates)), unless a custom due date is chosen |
 | GST | Lines are tax-inclusive or tax-exclusive according to the order's *rate includes GST* setting |
 | Tracking category | The order's Segment (copied from the customer when the order is created), on each turf line |
 
@@ -44,6 +44,10 @@ When Turfware raises an invoice for an order, it builds the invoice line by line
 
 **Less deposit Paid** — on the final invoice of an order that had a deposit invoice, only. A line reading *Less deposit Paid*, quantity 1, at the deposit amount as a negative, posted to the Deposit Payment Account Code, so the final invoice charges only the balance.
 
+<span id="balance-invoice-lines"></span>**Less invoice {number}** — on a balance invoice only. One line for each earlier invoice on the order, oldest first, reading for example *Less invoice 51234*, quantity 1, at minus what that invoice billed, posted to the Deposit Payment Account Code. A deposit invoice is taken off as *Less deposit Paid* instead.
+
+So a balance invoice lists the whole order as it is now, then takes off everything already invoiced, and charges only the difference. See [Changing a paid order](changing-a-paid-order.md#balance-invoice). If an earlier invoice on the order has no lines stored in Turfware (for example one linked from Sawfish), Turfware can't work out the balance and refuses with "An invoice on this order has no line items in Turfware; raise the balance in Sawfish."
+
 !!! note "Freight, laying and pickup always print those fixed names"
     The words *Freight Cost*, *Laying Cost* and *Pickup Cost* are fixed. Naming a service in Farm Settings does not change them — those lines come from the freight, laying and pickup settings on the order, not from a service record.
 
@@ -60,11 +64,26 @@ Every line carries a Sawfish item code and account code. Turfware resolves them 
 
 If a turf, product or service has no Sawfish codes of its own and the supplier has none either, the invoice can't be generated — which is why those fields are marked *required for invoicing* on each record.
 
-## The deposit invoice
+## The deposit invoice {#the-deposit-invoice}
 
 A deposit invoice is numbered with *-D* on the end of the order's invoice number (for example 51234-D). It has a single line, quantity 1, posted to the Deposit Payment Account Code set in [Company Information](../web-app/turfware-setup/farm-setup/company-information.md). The line's description lists the order's service type (for example *Delivery* or *Delivery and Installation*), then the Short Name of each product and service on the order, then *Total $X including GST*, then *Deposit Payment - X%*.
 
-As well as being raised when the customer accepts a quote that asks for a deposit, a deposit invoice can be raised from the order screen: open the actions menu (the **…** button) and choose **Send Deposit Invoice**. It's offered on a Quote, Quote Accepted or Pending order that has no invoice yet. The balance is invoiced later with **Send Final Invoice** (or when you record a manual payment), and that final invoice carries the *Less deposit Paid* line above.
+A deposit invoice is raised when the customer accepts a quote that asks for a deposit, or from the order screen with **Send Deposit Invoice** on a Quote, Quote Accepted or Pending order that has no invoice yet. For the steps, see [Deposit invoice](../web-app/order-management/creating-and-managing-an-order.md#deposit-invoice).
+
+- While only the deposit is paid, the order shows **Partial**.
+- If a deposit invoice is voided, the order no longer counts as deposited, so you can raise a new deposit invoice or a full invoice.
+- The balance is invoiced later with **Send Balance Invoice** (see [Changing a paid order](changing-a-paid-order.md#pending-orders)), when you record a manual payment, or on its scheduled day if Sending Invoice Automation is on. That final invoice carries the *Less deposit Paid* line above.
+
+## Due dates {#due-dates}
+
+Sales terms are set on the customer's client in Sawfish, and Turfware only reads them (see [Customer summary](../web-app/customers/customer-summary.md#customer-details)). An invoice's due date follows them:
+
+- **On Generate Invoice**, the due date starts at the customer's sales terms counted from the invoice date. You can change both dates before you save.
+- **On an invoice Turfware raises itself** (when an order is confirmed, a balance invoice, or the invoice automation):
+    - terms of 0 days after the invoice date, or no terms: due on the invoice date;
+    - longer terms: counted from the delivery date, by the terms type (for example 30 days after a 22 December delivery is due 21 January).
+
+When the invoice automation sends an invoice that already exists, it keeps the invoice's own dates.
 
 ## Where each name shows up
 

@@ -21,17 +21,26 @@ Three fields matter most:
 
 ![The customer form — ABN, Segment and Market Channel (highlighted), Organisation Type, primary person, Sawfish link, site contact and addresses](../../assets/customer-add-new.png)
 
-## The duplicate check — Confirm Sawfish Link
+## The duplicate check — Confirm Sawfish Link {#link-to-sawfish}
 
-When you press Save, Turfware checks the new customer against existing customers in the Turfware / Sawfish database to make sure you're not creating a duplicate.
+When you press Save, Turfware checks the new customer against the Sawfish clients that aren't linked to a Turfware customer yet, to make sure you're not creating a duplicate.
 
-If it finds a possible match, the Confirm Sawfish Link window appears, listing the Sawfish clients that look similar — with green ticks showing which details match (name, first name, last name, email):
+If it finds a possible match, the **Confirm Sawfish Link** window appears, listing the Sawfish clients that look similar, with green ticks showing which details match (name, first name, last name, email).
 
-- If one of them is this customer, click Link this Sawfish client on that row — the Turfware customer is linked to the existing Sawfish client, so invoices sync to the right account.
-- If it's genuinely a new customer, click Create new Sawfish client.
+- **Closest match first.** A client with the same email is listed first, then one whose name matches the customer's full name or business name, then the same phone, then the same last name, then the rest.
+- **Show more.** The window shows 15 clients at a time. When there are more, it says, for example, *Showing 15 of 21 matches*, and a **Show more** button under the list loads the next ones.
+- **Search.** Type in the search box (*Search Sawfish clients by name, email or phone*) to look for a client yourself. Clear the search to go back to the matched list.
 
-Sawfish clients already linked to another Turfware customer aren't offered — one Sawfish client links to one Turfware customer. And if Sawfish rejects the details you've entered (typically an email that already belongs to another customer), the save doesn't go through and the message tells you which customer is using them; fix the details, or link to that customer instead.
-- Cancel backs out without saving.
+Then:
+
+- If one of them is this customer, click **Link this Sawfish client** on that row. The Turfware customer is linked to the existing Sawfish client, so invoices sync to the right account.
+- If it's genuinely a new customer, click **Create new Sawfish client**.
+- **Cancel** backs out without saving.
+
+Sawfish clients already linked to another Turfware customer are never listed: one Sawfish client links to one Turfware customer. If Sawfish rejects the details you've entered (typically an email that already belongs to another customer), the save doesn't go through and the message tells you which customer is using them. Fix the details, or link to that customer instead.
+
+!!! tip "Linking an existing customer"
+    A customer saved without a Sawfish link shows *Cannot find Sawfish client? Try create a new Sawfish client.* under **Sawfish Client** when you edit them. Click it to open the same window and link or create the client.
 
 ![Confirm Sawfish Link — link an existing client or create a new one](../../assets/customer-sawfish-link.png)
 

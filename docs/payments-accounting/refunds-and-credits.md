@@ -20,7 +20,7 @@ When you refund a customer, do the refund in your accounting system with a credi
 Same process, but keep the order live and matched on the Turfware side:
 
 1. Refund the customer, and raise a credit note applied to the invoice in your accounting system for the partial amount (as above).
-2. Amend the Turfware order to reflect the change (as per the credit note), so both systems match.
+2. Amend the Turfware order to reflect the change (as per the credit note), so both systems match. When you save, Turfware warns that the order is lower than what was invoiced (**Order Lower Than Invoiced**) and keeps a credit-note banner on the order. That's expected once the credit note is done (see [Changing a paid order](changing-a-paid-order.md#credit-note)).
 3. Attach the credit note to the order's Documents and add a note in General Notes.
 
 ## Refunding a card payment

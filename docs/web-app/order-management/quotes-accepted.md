@@ -17,7 +17,8 @@ The list shows Order No., Quote ID, Accepted Date, Customer, Payment Status, Ord
 When a customer clicks **ACCEPT QUOTE & PAY DEPOSIT** (or **ACCEPT QUOTE**) in the quote email, Turfware:
 
 - changes the same record to **Quote Accepted** and clears its delivery date — no new order is created;
-- raises the deposit invoice in Sawfish, if a deposit is required; and
+- raises the deposit invoice in Sawfish, if a deposit is required — or, if you've already raised one with [Send Deposit Invoice](creating-and-managing-an-order.md#deposit-invoice), uses that one instead of raising another;
+- fills in the turf's default farm on any turf line that has no farm; and
 - takes the customer to the payment page (or, with no deposit, shows them a thank-you message).
 
 The quote counts as accepted as soon as they click, before they pay. Turfware doesn't send a separate acceptance email.

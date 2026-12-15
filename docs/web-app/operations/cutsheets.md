@@ -7,7 +7,7 @@ title: "Cutsheets"
 The Cutsheet report is a printable list of what the harvest team needs to cut.
 
 !!! note "Not the same as the Dashboard Cut Sheet"
-    This is the Operations **report**. The Dashboard [Cut Sheet](../dashboard/cut-sheet.md) is the live, on-screen view of harvest progress. Same source, different job.
+    This is the Operations **report**. The Dashboard [Cut Sheet](../dashboard/cut-sheet.md) is the on-screen view of harvest progress. Same source, different job: this report goes by harvest date, and the dashboard by delivery date.
 
 ## Where to find it
 
@@ -31,7 +31,9 @@ Across the top, a card for each turf variety in the range shows its order count 
 
 Each row is one turf line on one order. Columns: Order no., Harvest Date, Delivery Date, Order Status, Customer, Delivery Address (the suburb), Variety, Farm, SQM, **Est. kg**, Pallets, **m² / pallet**, **Units** (for example *179 rolls*), **Units / pallet**, Pallet Type, Cutsheet notes and Pallet Code.
 
-The four new columns come from the turf item's [Cutting settings](../turfware-setup/farm-settings/turf-varieties.md#4-cutting): the unit count is m² × units per m², the estimated weight is m² × weight per m², and the per-pallet figures divide those by the number of pallets. The table scrolls sideways inside its own frame on a narrow screen.
+These columns come from the turf item's [Cutting settings](../turfware-setup/farm-settings/turf-varieties.md#4-cutting): the unit count is m² × units per m², the estimated weight is m² × weight per m², and the per-pallet figures divide those by the number of pallets. The table scrolls sideways inside its own frame on a narrow screen.
+
+If **Show per-pallet split on cutsheets and labels** is off in [Company Information → Order Workflow](../turfware-setup/farm-setup/company-information.md#pallet-split), the list leaves out m² / pallet and Units / pallet, so the farm decides the split on the day. The PDF leaves out m² / pallet and Per pallet, and the Excel leaves out the same two columns.
 
 You can change a line's **Farm** (pick from the dropdown) or **Pallet Code** straight from the table. A pallet code that's already used on another line in the list is rejected.
 
@@ -48,26 +50,32 @@ The **Dockets and labels** button (top right, same date and farm filter as the l
 !!! note "Screen and paperwork agree"
     All three use the **harvest date** you've filtered on — the same as the list — so what you see on screen is what prints. An order with no harvest date doesn't appear on any of them.
 
-## What's on a pallet label
+## Pallet labels {#pallet-labels}
 
 Each label is for one pallet and is meant to be read by whoever is loading or receiving it. Here's one as it prints:
 
 ![A pallet label — deliver-to details on the left, pallet 1 of 4 with the turf and quantities on the right, the perishable notice and your contact number below](../../assets/op-pallet-label.png)
 
-Reading it:
+Reading it, from the top:
 
-- Who it's for: customer name, delivery address, site phone, and the order number.
-- When and how: delivery date, the delivering carrier, and any delivery notes under **Comments**.
-- What's on it: the turf variety, the units on this pallet (for example *179 rolls*), the m² on this pallet, and **Pallet 3 of 8** so a partial drop is obvious.
-- For a multi-leg delivery, a strip showing the hand-over: the depot it goes via, the carrier for that leg and the leg date — see [Multi-leg freight](../order-management/creating-and-managing-an-order.md#multi-leg-freight).
-- A reminder that turf is perishable and must be laid immediately, and your contact number.
+- **Carrier band** — the carrier's name across the top. It prints once the order is on a run. On a multi-leg delivery it lists each leg's carrier, joined by *c/o —*.
+- **Deliver to** (left) — the customer's name and street, then the suburb in large capitals and the postcode on its own line, so the drop can be read from across the yard. Phone (the site contact's, or the customer's), delivery date and any delivery notes under **Comments** sit at the bottom of the panel.
+- **Pallets** (right) — the pallet number in large type, for example *3 of 8*. Pallets are numbered across the whole order, so a part drop is obvious. Under it: the order number, the [pallet type](../turfware-setup/farm-settings/pallet-types.md) as *Pallet: Steel* when the order has one, and the turf.
+- **This pallet** or **Order total** — depends on **Show per-pallet split on cutsheets and labels**:
+    - On: *This pallet: 60 rolls · 27.5 m²*, the quantity on this pallet.
+    - Off: *Order total: …*, the whole order. On an order with more than one turf, a *This turf: …* line comes first. The total shows rolls or slabs as well as m² only when **Show units and pallets on the invoice line** is on, every line has a count and all lines use the same unit. Otherwise it's m² only.
+- **Multi-leg delivery** — each hand-over gets its own *Deliver to · leg 1 of 2* block above the final address: the depot name and address, the leg date and the carrier for that leg. The final address and its carrier follow. The address lines step down in size to make room. See [Multi-leg freight](../order-management/creating-and-managing-an-order.md#multi-leg-freight).
+- **Forward to** — when the customer's own freight takes the turf on from the drop, the drop is the freight depot and a boxed *Forward to* block names the final customer. See [Forward to](../order-management/creating-and-managing-an-order.md#forward-to).
+- **Notice** — a reminder that turf is perishable and must be laid immediately, and your contact number.
 
 ### Changing what's printed on the label
 
-Three things on the label come from your settings, under System Settings → [Company Information](../turfware-setup/farm-setup/company-information.md):
+These things on the label come from your settings, under System Settings → [Company Information](../turfware-setup/farm-setup/company-information.md):
 
 - **Your logo** — the **PDF Logo** under *Logo & Theme*, printed in the bottom corner. This is the same logo used on invoices and dockets.
 - **Your name and number** — the **Display Name** and **Office / Main Phone Number** from *Company Details*, printed beside the logo as *Name · Phone*.
 - **The Contact line** — the same **Office / Main Phone Number**, printed under the perishable notice as *Contact: …*, so whoever is handling the pallet knows who to ring.
+- **Per-pallet or total** — **Show per-pallet split on cutsheets and labels** under *Order Workflow* (see [above](#pallet-labels)).
+- **Rolls or slabs in the total** — **Show units and pallets on the invoice line** under *Pricing Settings*. It only matters when the split is off.
 
-Everything else on the label comes from the order — the customer, address, date, carrier, pallet count, turf and quantities — and can't be edited on the label itself; change it on the order and regenerate. The perishable notice and the *Generated by www.turfware.com.au* line are fixed.
+Everything else on the label comes from the order — the customer, address, date, carrier, pallet type, pallet count, turf and quantities — and can't be edited on the label itself; change it on the order and regenerate. The perishable notice and the *Generated by www.turfware.com.au* line are fixed.

@@ -38,15 +38,26 @@ Internal notes about the turf — characteristics, care, ideal use. For your tea
 
 ## 4. Cutting
 
-How this variety is cut, and how a square-metre quantity turns into a count the yard can work with. These were company-wide settings until now; they're set per turf item so that *Sir Walter – Small Roll* and *Sir Walter – Slab* each count correctly.
+How this variety is cut, and how a square-metre quantity turns into a count the yard can work with. They're set per turf item so that *Sir Walter – Small Roll* and *Sir Walter – Slab* each count correctly.
 
 - **Unit** — Roll or Slab. Shows on the [cut sheet and pallet labels](../../operations/cutsheets.md). It also shows on the customer's [invoice](../../../payments-accounting/what-goes-on-the-invoice.md) ("715 rolls on 8 pallets · 500 m²") when **Show units and pallets on the invoice line** is turned on under [Company Information → Pricing Settings](../farm-setup/company-information.md#pricing-settings).
 - **Units per m²** — how many rolls or slabs make up one square metre (for example 1.43 for a small roll, 1.39 for a slab). Turfware multiplies the order's m² by this to get the unit count, and the helper text under the field shows the sum for a 500 m² order as you type — *slabs per m² · 500 m² = 695 slabs*.
 - **SQM per pallet** — how many square metres fit on a pallet. Drives the pallet count on every order.
 - **Weight kg per m²** — average weight of one square metre. Used for the estimated weight on cut sheets and the transport report, so trucks can be planned.
 
-!!! note "Varieties set up before this release"
-    Every existing variety was given a Unit and Units per m² from the old company-wide Cutting style setting, so nothing changes until you edit it. A variety with no Units per m² falls back to that company setting.
+Whether the cut sheet and pallet labels split these figures per pallet is set by **Show per-pallet split on cutsheets and labels** in [Company Information → Order Workflow](../farm-setup/company-information.md#order-workflow).
+
+!!! note "A variety with no Units per m²"
+    A variety with no Units per m² of its own falls back to the company-wide Cutting style setting.
+
+### Default farm {#default-farm}
+
+**Default farm** is the farm that fills in on a new order line when this turf is picked. It also fills lines that come in from Shopify or from an accepted quote with no farm. The list shows your published farms as *Farm (Farm group)*. Leave it blank for no default.
+
+- The farm can still be changed on the order. A farm picked on the line before the turf is kept.
+- Existing orders aren't changed.
+- With [Turfware Trade](../../turfware-trade/index.md#match-turf) switched on, the default farm can be a connected supplier.
+- Set it so that farm group cut-offs and [capacity per farm group](farm-groups.md#capacity-per-farm-group) apply to lines nobody gave a farm.
 
 ## 5. Status
 

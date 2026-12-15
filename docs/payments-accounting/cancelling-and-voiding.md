@@ -21,9 +21,13 @@ The invoice is voided in Sawfish, marked **VOIDED**, and removed from the custom
 Two rules apply to voiding:
 
 - An invoice can only be voided on an order that is **Lost** or has been **deleted** — so set the status to Lost first (below).
-- An invoice that already has a **payment against it can't be voided**. Reinstate the order instead, or handle the payment in Sawfish (a credit or refund).
+- An invoice that already has a **payment against it can't be voided**. Each invoice is checked on its own, so on a Lost order whose first invoice is paid you can still void an unpaid balance invoice. For a paid invoice, reinstate the order instead, or handle the payment in your accounting system (a credit note or refund, see [Refunds & credits](refunds-and-credits.md)).
 
 The same screen is where you close the order — set the status to **Lost** (top right) and Save changes, as below.
+
+## A Lost order is never billed again {#lost-no-balance}
+
+A Lost order is never offered a balance invoice: **Send Balance Invoice** and the balance banner don't show, even if a voided balance invoice left part of the order unbilled. A Lost order with a paid invoice shows no credit-note banner either. If you reinstate the order, Turfware offers the balance invoice again, because that money is owed.
 
 ## Close the order
 
