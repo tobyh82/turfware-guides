@@ -4,9 +4,9 @@ title: "Turfware Trade"
 
 # Turfware Trade
 
-Turfware Trade is a wholesale agreement between two Turfware sites. One site places orders (the ordering site). The other grows and supplies the turf (the supplier site). Each partner keeps its own Turfware, its own customers and its own orders. Turfware Trade links the two, so turf lines on the ordering site's order arrive on the supplier site as an order, and both orders stay in step.
+Turfware Trade connects two businesses that both use Turfware, so one can fill the other's wholesale orders. Orders are pushed from one business to the other for fulfilment, with no purchase orders, emails or back and forth.
 
-The ordering site keeps its customer. The supplier gets only what the delivery needs: the site address, the site contact's name and phone, and the end customer's name. It never sees the customer's email, the sell price or the margin.
+Client information is never shared. The supplier only gets the order to fulfil and the delivery details.
 
 This page covers both sides. For what the supplier site does with an order once it arrives, see [Supplying through Turfware Trade](supplier-side.md).
 
